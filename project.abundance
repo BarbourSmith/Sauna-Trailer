@@ -34431,7 +34431,7 @@
                               "ioValues": [
                                 {
                                   "name": "diameter",
-                                  "ioValue": 25.4
+                                  "ioValue": 31.75
                                 }
                               ]
                             },
@@ -34506,8 +34506,8 @@
                                 },
                                 {
                                   "name": "Item Name",
-                                  "ioValue": "1/4 in fender washer, 1 in OD, zinc",
-                                  "currentEquation": "1/4 in fender washer, 1 in OD, zinc"
+                                  "ioValue": "1/4 in x 1-1/4 in fender washer, zinc",
+                                  "currentEquation": "1/4 in x 1-1/4 in fender washer, zinc"
                                 },
                                 {
                                   "name": "Number Needed",
@@ -34515,18 +34515,19 @@
                                 },
                                 {
                                   "name": "Cost (USD)",
-                                  "ioValue": 0
+                                  "ioValue": 0.276
                                 },
                                 {
                                   "name": "Source Link",
-                                  "ioValue": ""
+                                  "ioValue": "https://www.homedepot.com/p/Everbilt-1-4-in-x-1-1-4-in-Zinc-Plated-Steel-Fender-Washer-6-per-Pack-802421/204276338",
+                                  "currentEquation": "https://www.homedepot.com/p/Everbilt-1-4-in-x-1-1-4-in-Zinc-Plated-Steel-Fender-Washer-6-per-Pack-802421/204276338"
                                 }
                               ],
                               "BOMitem": {
-                                "BOMitemName": "1/4 in fender washer, 1 in OD, zinc",
+                                "BOMitemName": "1/4 in x 1-1/4 in fender washer, zinc",
                                 "numberNeeded": 1,
-                                "costUSD": 0,
-                                "source": ""
+                                "costUSD": 0.276,
+                                "source": "https://www.homedepot.com/p/Everbilt-1-4-in-x-1-1-4-in-Zinc-Plated-Steel-Fender-Washer-6-per-Pack-802421/204276338"
                               }
                             }
                           ],
@@ -34706,18 +34707,19 @@
                                 },
                                 {
                                   "name": "Cost (USD)",
-                                  "ioValue": 0
+                                  "ioValue": 0.1725
                                 },
                                 {
                                   "name": "Source Link",
-                                  "ioValue": ""
+                                  "ioValue": "https://www.homedepot.com/p/Everbilt-1-4-in-20-Zinc-Hex-Nut-10-Pack-824561/314745701",
+                                  "currentEquation": "https://www.homedepot.com/p/Everbilt-1-4-in-20-Zinc-Hex-Nut-10-Pack-824561/314745701"
                                 }
                               ],
                               "BOMitem": {
                                 "BOMitemName": "1/4-20 hex nut, zinc",
                                 "numberNeeded": 1,
-                                "costUSD": 0,
-                                "source": ""
+                                "costUSD": 0.1725,
+                                "source": "https://www.homedepot.com/p/Everbilt-1-4-in-20-Zinc-Hex-Nut-10-Pack-824561/314745701"
                               }
                             }
                           ],
