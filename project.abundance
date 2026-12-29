@@ -11104,7 +11104,7 @@
               "ioValues": [
                 {
                   "name": "Number",
-                  "ioValue": 20
+                  "ioValue": 21
                 },
                 {
                   "name": "Dist",
@@ -11180,7 +11180,7 @@
                     },
                     {
                       "name": "Number",
-                      "ioValue": 20
+                      "ioValue": 21
                     },
                     {
                       "name": "Dist",
@@ -38582,7 +38582,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 2743.2
+                  "ioValue": 2767.2
                 }
               ]
             },
@@ -38622,7 +38622,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -1371.6
+                  "ioValue": -1383.6
                 },
                 {
                   "name": "yDist",
@@ -38661,8 +38661,8 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Corrugated metal roofing, dark grey, 76 mm (3 in) waves, 9 ft lengths to wrap the sauna",
-                  "currentEquation": "Corrugated metal roofing, dark grey, 76 mm (3 in) waves, 9 ft lengths to wrap the sauna"
+                  "ioValue": "Corrugated metal roofing, dark grey, 76 mm (3 in) waves: covers 2.77 m long x 5.05 m around",
+                  "currentEquation": "Corrugated metal roofing, dark grey, 76 mm (3 in) waves: covers 2.77 m long x 5.05 m around"
                 },
                 {
                   "name": "Number Needed",
@@ -38678,7 +38678,7 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Corrugated metal roofing, dark grey, 76 mm (3 in) waves, 9 ft lengths to wrap the sauna",
+                "BOMitemName": "Corrugated metal roofing, dark grey, 76 mm (3 in) waves: covers 2.77 m long x 5.05 m around",
                 "numberNeeded": 1,
                 "costUSD": 0,
                 "source": ""
@@ -38723,6 +38723,235 @@
             }
           ],
           "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.42,
+          "y": 0.92,
+          "uniqueID": "id-148479",
+          "name": "Trim Board To Roof",
+          "ioValues": [
+            {
+              "name": "Board",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Outline",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-148481",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0187,
+              "y": 0.1136,
+              "uniqueID": "id-148483",
+              "name": "Board",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0187,
+              "y": 0.1818,
+              "uniqueID": "id-148486",
+              "name": "Outline",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Rectangle",
+              "x": 0.05,
+              "y": 0.5,
+              "uniqueID": "id-148489",
+              "ioValues": [
+                {
+                  "name": "x length",
+                  "ioValue": 5000
+                },
+                {
+                  "name": "y length",
+                  "ioValue": 5000
+                }
+              ]
+            },
+            {
+              "atomType": "Difference",
+              "x": 0.22,
+              "y": 0.6,
+              "uniqueID": "id-148493",
+              "ioValues": [
+                {
+                  "name": "retain",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "remove",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.36,
+              "y": 0.6,
+              "uniqueID": "id-148497",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 60
+                }
+              ]
+            },
+            {
+              "atomType": "Rotate",
+              "x": 0.5,
+              "y": 0.6,
+              "uniqueID": "id-148501",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "x-axis degrees",
+                  "ioValue": 90
+                },
+                {
+                  "name": "y-axis degrees",
+                  "ioValue": 0
+                },
+                {
+                  "name": "z-axis degrees",
+                  "ioValue": 90
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.64,
+              "y": 0.6,
+              "uniqueID": "id-148507",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 1326
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 0
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 0
+                }
+              ]
+            },
+            {
+              "atomType": "Difference",
+              "x": 0.8,
+              "y": 0.4,
+              "uniqueID": "id-148513",
+              "ioValues": [
+                {
+                  "name": "retain",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "remove",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "retain",
+              "ap1ID": "id-148483",
+              "ap2ID": "id-148513"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-148486",
+              "ap2ID": "id-148493"
+            },
+            {
+              "ap2Name": "retain",
+              "ap1ID": "id-148489",
+              "ap2ID": "id-148493"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-148493",
+              "ap2ID": "id-148497"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-148497",
+              "ap2ID": "id-148501"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-148501",
+              "ap2ID": "id-148507"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-148507",
+              "ap2ID": "id-148513"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-148513",
+              "ap2ID": "id-148481"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Assembly",
+          "x": 0.75,
+          "y": 0.1,
+          "uniqueID": "id-148517",
+          "ioValues": [
+            {
+              "name": "makeDisjoint",
+              "ioValue": false
+            },
+            {
+              "name": "Shape 1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape2",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape3",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
         },
         {
           "atomType": "Molecule",
@@ -46129,11 +46358,6 @@
           "ap2ID": "id-15356"
         },
         {
-          "ap2Name": "input",
-          "ap1ID": "2ede00f0-ba12-4a6b-8ffb-f770367f92cc",
-          "ap2ID": "id-96817"
-        },
-        {
           "ap2Name": "geometry",
           "ap1ID": "63c8e0a8-8199-47fa-a620-8f3f4bec0b56",
           "ap2ID": "id-39011"
@@ -46204,14 +46428,34 @@
           "ap2ID": "id-148047"
         },
         {
+          "ap2Name": "Outline",
+          "ap1ID": "id-147893",
+          "ap2ID": "id-148479"
+        },
+        {
           "ap2Name": "New Envlope",
           "ap1ID": "id-147993",
           "ap2ID": "7f54861d-e0f1-4946-b14c-080851e157de"
         },
         {
+          "ap2Name": "Shape2",
+          "ap1ID": "id-148047",
+          "ap2ID": "id-148517"
+        },
+        {
+          "ap2Name": "Shape 9",
+          "ap1ID": "id-148479",
+          "ap2ID": "2ede00f0-ba12-4a6b-8ffb-f770367f92cc"
+        },
+        {
           "ap2Name": "geometry",
-          "ap1ID": "id-15356",
+          "ap1ID": "id-148517",
           "ap2ID": "63c8e0a8-8199-47fa-a620-8f3f4bec0b56"
+        },
+        {
+          "ap2Name": "Shape 1",
+          "ap1ID": "id-15356",
+          "ap2ID": "id-148517"
         },
         {
           "ap2Name": "Shape 7",
@@ -46229,9 +46473,14 @@
           "ap2ID": "id-96736"
         },
         {
-          "ap2Name": "Shape 9",
+          "ap2Name": "Board",
           "ap1ID": "id-96736",
-          "ap2ID": "2ede00f0-ba12-4a6b-8ffb-f770367f92cc"
+          "ap2ID": "id-148479"
+        },
+        {
+          "ap2Name": "input",
+          "ap1ID": "id-96736",
+          "ap2ID": "id-96817"
         }
       ],
       "fileTypeVersion": 1
