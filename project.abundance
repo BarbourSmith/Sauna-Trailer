@@ -38955,6 +38955,3383 @@
         },
         {
           "atomType": "Molecule",
+          "x": 0.42,
+          "y": 0.93,
+          "uniqueID": "id-148523",
+          "name": "Lath Lining",
+          "ioValues": [
+            {
+              "name": "Bench",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Lounge",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Chimney Board",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Pole",
+              "ioValue": 10
+            }
+          ],
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-148525",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0187,
+              "y": 0.1136,
+              "uniqueID": "id-148527",
+              "name": "Bench",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0187,
+              "y": 0.1818,
+              "uniqueID": "id-148530",
+              "name": "Lounge",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0187,
+              "y": 0.25,
+              "uniqueID": "id-148533",
+              "name": "Chimney Board",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.35,
+              "y": 0.3,
+              "uniqueID": "id-148536",
+              "name": "Full Lining",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-148538",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.08,
+                  "y": 0.5,
+                  "uniqueID": "id-148540",
+                  "name": "One Row",
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-148542",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Molecule",
+                      "x": 0.08,
+                      "y": 0.25,
+                      "uniqueID": "id-148544",
+                      "name": "Lath",
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-148546",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Rectangle",
+                          "x": 0.1,
+                          "y": 0.5,
+                          "uniqueID": "id-148548",
+                          "ioValues": [
+                            {
+                              "name": "x length",
+                              "ioValue": 36
+                            },
+                            {
+                              "name": "y length",
+                              "ioValue": 7.5
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Extrude",
+                          "x": 0.3,
+                          "y": 0.5,
+                          "uniqueID": "id-148552",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "height",
+                              "ioValue": 1219.1999999999998
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Color",
+                          "x": 0.5,
+                          "y": 0.5,
+                          "uniqueID": "id-148556",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ],
+                          "selectedColor": "Tan"
+                        },
+                        {
+                          "atomType": "Add-BOM-Tag",
+                          "x": 0.7,
+                          "y": 0.5,
+                          "uniqueID": "id-148559",
+                          "name": "Add BOM Tag",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Item Name",
+                              "ioValue": "Lath",
+                              "currentEquation": "Lath"
+                            },
+                            {
+                              "name": "Number Needed",
+                              "ioValue": 1
+                            },
+                            {
+                              "name": "Cost (USD)",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "Source Link",
+                              "ioValue": ""
+                            }
+                          ],
+                          "BOMitem": {
+                            "BOMitemName": "Lath",
+                            "numberNeeded": 1,
+                            "costUSD": 0,
+                            "source": ""
+                          }
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-148548",
+                          "ap2ID": "id-148552"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-148552",
+                          "ap2ID": "id-148556"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-148556",
+                          "ap2ID": "id-148559"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-148559",
+                          "ap2ID": "id-148546"
+                        }
+                      ],
+                      "fileTypeVersion": 1
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.35,
+                      "y": 0.35,
+                      "uniqueID": "id-148566",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": -1219.1999999999998
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Molecule",
+                      "x": 0.08,
+                      "y": 0.7,
+                      "uniqueID": "id-148572",
+                      "name": "Overhang Lath",
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-148574",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Rectangle",
+                          "x": 0.1,
+                          "y": 0.5,
+                          "uniqueID": "id-148576",
+                          "ioValues": [
+                            {
+                              "name": "x length",
+                              "ioValue": 36
+                            },
+                            {
+                              "name": "y length",
+                              "ioValue": 7.5
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Extrude",
+                          "x": 0.35,
+                          "y": 0.5,
+                          "uniqueID": "id-148580",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "height",
+                              "ioValue": 147.29999999999995
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Color",
+                          "x": 0.6,
+                          "y": 0.5,
+                          "uniqueID": "id-148584",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ],
+                          "selectedColor": "Tan"
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-148576",
+                          "ap2ID": "id-148580"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-148580",
+                          "ap2ID": "id-148584"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-148584",
+                          "ap2ID": "id-148574"
+                        }
+                      ],
+                      "fileTypeVersion": 1
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.35,
+                      "y": 0.6,
+                      "uniqueID": "id-148587",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 1236.3
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.35,
+                      "y": 0.8,
+                      "uniqueID": "id-148593",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": -1383.6
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.65,
+                      "y": 0.5,
+                      "uniqueID": "id-148599",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": false
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape4",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape5",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148544",
+                      "ap2ID": "id-148566"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-148544",
+                      "ap2ID": "id-148599"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-148566",
+                      "ap2ID": "id-148599"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148572",
+                      "ap2ID": "id-148587"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148572",
+                      "ap2ID": "id-148593"
+                    },
+                    {
+                      "ap2Name": "Shape3",
+                      "ap1ID": "id-148587",
+                      "ap2ID": "id-148599"
+                    },
+                    {
+                      "ap2Name": "Shape4",
+                      "ap1ID": "id-148593",
+                      "ap2ID": "id-148599"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-148599",
+                      "ap2ID": "id-148542"
+                    }
+                  ],
+                  "fileTypeVersion": 1
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.28,
+                  "y": 0.3,
+                  "uniqueID": "id-148607",
+                  "name": "Around the Circle",
+                  "ioValues": [
+                    {
+                      "name": "Row",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-148609",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1136,
+                      "uniqueID": "id-148611",
+                      "name": "Row",
+                      "type": "geometry",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.2,
+                      "y": 0.5,
+                      "uniqueID": "id-148614",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 850.45
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "GitHubMolecule",
+                      "x": 0.4,
+                      "y": 0.5,
+                      "uniqueID": "id-148626",
+                      "name": "RotatePattern",
+                      "ioValues": [
+                        {
+                          "name": "Shape",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Number",
+                          "ioValue": 108
+                        },
+                        {
+                          "name": "Angle",
+                          "ioValue": 2.588
+                        }
+                      ],
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 1,
+                          "y": 0.5,
+                          "uniqueID": "id-148621",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1136,
+                          "uniqueID": "id-148622",
+                          "name": "Shape",
+                          "type": "geometry",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1818,
+                          "uniqueID": "id-148623",
+                          "name": "Number",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.25,
+                          "uniqueID": "id-148624",
+                          "name": "Angle",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Code",
+                          "x": 0.6,
+                          "y": 0.4,
+                          "uniqueID": "id-148625",
+                          "ioValues": [
+                            {
+                              "name": "shape",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "count",
+                              "ioValue": 108
+                            },
+                            {
+                              "name": "angle",
+                              "ioValue": 2.588
+                            }
+                          ],
+                          "interpreterVersion": 1,
+                          "code": "function run(\n  shape: Assembly,\n  count: number = 3,\n  angle: number = 20,\n) {\n  const axis: [number, number, number] = [0, 0, 1];\n  const center: [number, number, number] = [0, 0, 0];\n  const center2D: [number, number] = [center[0], center[1]];\n  const anglePerCopy = angle;\n  const shapesArray: Assembly[] = [];\n\n  for (let i = 0; i < count; i++) {\n    const rotationAngle = anglePerCopy * i;\n\n    const rotatedAssembly = new Assembly(shape).onLeafs((leaf) => {\n      if (leaf.is2D()) {\n        // For 2D shapes, rotating about the plane normal is done entirely\n        // within the plane. Do NOT also pivot the plane or the rotation doubles.\n        leaf.geometry = leaf.geometry.clone().rotate(rotationAngle, center2D);\n      } else {\n        leaf.geometry = leaf.geometry.clone().rotate(rotationAngle, center, axis);\n      }\n      return leaf;\n    });\n\n    shapesArray.push(rotatedAssembly);\n  }\n\n  return shapesArray;\n}",
+                          "compiledCode": "\"use strict\";\nfunction run(shape, count = 3, angle = 20) {\n    const axis = [0, 0, 1];\n    const center = [0, 0, 0];\n    const center2D = [center[0], center[1]];\n    const anglePerCopy = angle;\n    const shapesArray = [];\n    for (let i = 0; i < count; i++) {\n        const rotationAngle = anglePerCopy * i;\n        const rotatedAssembly = new Assembly(shape).onLeafs((leaf) => {\n            if (leaf.is2D()) {\n                // For 2D shapes, rotating about the plane normal is done entirely\n                // within the plane. Do NOT also pivot the plane or the rotation doubles.\n                leaf.geometry = leaf.geometry.clone().rotate(rotationAngle, center2D);\n            }\n            else {\n                leaf.geometry = leaf.geometry.clone().rotate(rotationAngle, center, axis);\n            }\n            return leaf;\n        });\n        shapesArray.push(rotatedAssembly);\n    }\n    return shapesArray;\n}\n"
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "shape",
+                          "ap1ID": "id-148622",
+                          "ap2ID": "id-148625"
+                        },
+                        {
+                          "ap2Name": "count",
+                          "ap1ID": "id-148623",
+                          "ap2ID": "id-148625"
+                        },
+                        {
+                          "ap2Name": "angle",
+                          "ap1ID": "id-148624",
+                          "ap2ID": "id-148625"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-148625",
+                          "ap2ID": "id-148621"
+                        }
+                      ],
+                      "parentRepo": {
+                        "owner": "BarbourSmith",
+                        "repoName": "RotatePattern",
+                        "privateRepo": false,
+                        "dateModified": "2026-09-11T21:25:18Z"
+                      },
+                      "lastReloadedFromGithubAt": 1798568409296,
+                      "unitsKey": "Inches",
+                      "fileTypeVersion": 1
+                    },
+                    {
+                      "atomType": "Rotate",
+                      "x": 0.6,
+                      "y": 0.5,
+                      "uniqueID": "id-148641",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "x-axis degrees",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "y-axis degrees",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "z-axis degrees",
+                          "ioValue": -138.458
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.78,
+                      "y": 0.5,
+                      "uniqueID": "id-148647",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 1000
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148611",
+                      "ap2ID": "id-148614"
+                    },
+                    {
+                      "ap2Name": "Shape",
+                      "ap1ID": "id-148614",
+                      "ap2ID": "id-148626"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148626",
+                      "ap2ID": "id-148641"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148641",
+                      "ap2ID": "id-148647"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-148647",
+                      "ap2ID": "id-148609"
+                    }
+                  ],
+                  "fileTypeVersion": 1
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.28,
+                  "y": 0.7,
+                  "uniqueID": "id-148653",
+                  "name": "Down the Legs",
+                  "ioValues": [
+                    {
+                      "name": "Row",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-148655",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1136,
+                      "uniqueID": "id-148657",
+                      "name": "Row",
+                      "type": "geometry",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Rotate",
+                      "x": 0.18,
+                      "y": 0.5,
+                      "uniqueID": "id-148660",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "x-axis degrees",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "y-axis degrees",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "z-axis degrees",
+                          "ioValue": 90
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.32,
+                      "y": 0.5,
+                      "uniqueID": "id-148666",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 545.85
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 332
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "GitHubMolecule",
+                      "x": 0.47,
+                      "y": 0.5,
+                      "uniqueID": "id-148687",
+                      "name": "Linear-Pattern",
+                      "ioValues": [
+                        {
+                          "name": "Number",
+                          "ioValue": 9
+                        },
+                        {
+                          "name": "Geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "distX",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "distY",
+                          "ioValue": -36.6
+                        },
+                        {
+                          "name": "distZ",
+                          "ioValue": 0,
+                          "currentEquation": "0"
+                        }
+                      ],
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-148673",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Rectangle",
+                          "x": 0.2798,
+                          "y": 0.2117,
+                          "uniqueID": "id-148674",
+                          "ioValues": [
+                            {
+                              "name": "x length",
+                              "ioValue": 10
+                            },
+                            {
+                              "name": "y length",
+                              "ioValue": 10
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1136,
+                          "uniqueID": "id-148675",
+                          "name": "Number",
+                          "type": "number",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1818,
+                          "uniqueID": "id-148676",
+                          "name": "Geometry",
+                          "type": "geometry",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.25,
+                          "uniqueID": "id-148677",
+                          "name": "distX",
+                          "type": "number",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.3182,
+                          "uniqueID": "id-148678",
+                          "name": "distY",
+                          "type": "number",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.3863,
+                          "uniqueID": "id-148679",
+                          "name": "distZ",
+                          "type": "number",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Readme",
+                          "x": 0.7795,
+                          "y": 0.2788,
+                          "uniqueID": "id-148680",
+                          "name": "README",
+                          "ioValues": [
+                            {
+                              "name": "value",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ],
+                          "readMeText": "Readme text here",
+                          "global": true
+                        },
+                        {
+                          "atomType": "Extrude",
+                          "x": 0.38,
+                          "y": 0.2896,
+                          "uniqueID": "id-148681",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "height",
+                              "ioValue": 10
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Code",
+                          "x": 0.6035,
+                          "y": 0.2143,
+                          "uniqueID": "id-148682",
+                          "ioValues": [
+                            {
+                              "name": "shape",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "count",
+                              "ioValue": 5
+                            },
+                            {
+                              "name": "distX",
+                              "ioValue": 20
+                            },
+                            {
+                              "name": "distY",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "distZ",
+                              "ioValue": 0
+                            }
+                          ],
+                          "interpreterVersion": 1,
+                          "code": "\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(\n  shape: Assembly,\n  count: number = 5,\n  distX: number = 10,\n  distY: number = 0,\n  distZ: number = 0           \n) {\n  let shapesArray = [];\n  for (let i = 0; i < count; i++) {\n    const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n      if (leaf.is2D()) {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i)\n        leaf.plane = leaf.plane.translateZ(distZ * i)\n      } else {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i)\n      }\n      return leaf;\n    })\n    shapesArray.push(offsetAssembly)\n  }\n  return shapesArray;\n}\n",
+                          "compiledCode": "\"use strict\";\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(shape, count = 5, distX = 10, distY = 0, distZ = 0) {\n    let shapesArray = [];\n    for (let i = 0; i < count; i++) {\n        const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n            if (leaf.is2D()) {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i);\n                leaf.plane = leaf.plane.translateZ(distZ * i);\n            }\n            else {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i);\n            }\n            return leaf;\n        });\n        shapesArray.push(offsetAssembly);\n    }\n    return shapesArray;\n}\n"
+                        },
+                        {
+                          "atomType": "Code",
+                          "x": 0.4012,
+                          "y": 0.6829,
+                          "uniqueID": "id-148683",
+                          "ioValues": [
+                            {
+                              "name": "shape",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "count",
+                              "ioValue": 9
+                            },
+                            {
+                              "name": "distX",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "distY",
+                              "ioValue": -36.6
+                            },
+                            {
+                              "name": "distZ",
+                              "ioValue": 0
+                            }
+                          ],
+                          "interpreterVersion": 1,
+                          "code": "\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(\n  shape: Assembly,\n  count: number = 5,\n  distX: number = 10,\n  distY: number = 0,\n  distZ: number = 0\n) {\n  let shapesArray = [];\n  for (let i = 0; i < count; i++) {\n    const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n      if (leaf.is2D()) {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i)\n        leaf.plane = leaf.plane.translateZ(distZ * i)\n      } else {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i)\n      }\n      return leaf;\n    })\n    shapesArray.push(offsetAssembly)\n  }\n  return shapesArray;\n}\n",
+                          "compiledCode": "\"use strict\";\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(shape, count = 5, distX = 10, distY = 0, distZ = 0) {\n    let shapesArray = [];\n    for (let i = 0; i < count; i++) {\n        const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n            if (leaf.is2D()) {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i);\n                leaf.plane = leaf.plane.translateZ(distZ * i);\n            }\n            else {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i);\n            }\n            return leaf;\n        });\n        shapesArray.push(offsetAssembly);\n    }\n    return shapesArray;\n}\n"
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.459,
+                          "y": 0.4143,
+                          "uniqueID": "id-148684",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 3
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 9
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Assembly",
+                          "x": 0.5247,
+                          "y": 0.4743,
+                          "uniqueID": "id-148685",
+                          "ioValues": [
+                            {
+                              "name": "makeDisjoint",
+                              "ioValue": true
+                            },
+                            {
+                              "name": "Shape 1",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape 2",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Code",
+                          "x": 0.679,
+                          "y": 0.2171,
+                          "uniqueID": "id-148686",
+                          "ioValues": [
+                            {
+                              "name": "Shape",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Number",
+                              "ioValue": 5
+                            },
+                            {
+                              "name": "distX",
+                              "ioValue": 10
+                            },
+                            {
+                              "name": "distY",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "distZ",
+                              "ioValue": 0
+                            }
+                          ],
+                          "interpreterVersion": 0,
+                          "code": "// Example Code\nconst Inputs = [\n  { inputName: \"Shape\", type: \"geometry\", defaultValue: null },\n  { inputName: \"Number\", type: \"number\", defaultValue: 5 },\n  { inputName: \"distX\", type: \"number\", defaultValue: 10 },\n    { inputName: \"distY\", type: \"number\", defaultValue: 0 },\n    { inputName: \"distZ\", type: \"number\", defaultValue: 0 }\n];\n\nlet shapesArray = [];\nfor (let i = 0; i < Number; i++) {\n    let rotatedShape = await Move(Shape, distX * i, distY * i,distZ * i);\n    shapesArray.push(rotatedShape);\n}\n\nlet assembledShape = await Assembly(shapesArray)\n\nreturn assembledShape;\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n    /**\n    To Use the Code Atom, enter your inputs to the input list a.e Inputs:[shape, height]\n    If your input is connected to another atom with a replicad geometry you can access its geometry by looking up its ID in your library. a.e library[Input1].geometry[0] \n    Use any replicad available methods to modify your geometry. Learn more about all of the available methods at \n    https://replicad.xyz/docs/introapp/UserGuide.html \n    Return a replicad object that includes geometry, color, tags and plane. \n\n\n    Example Code Atom:\n\n      Inputs:[shape, x];\n\n      let finalShape = library[shape].geometry[0].clone.translate[x,0,0]\n\n      return {geometry: finalShape, color: library[shape].color, plane: library[shape].plane, tags: library[shape].tags }\n\n      - See more examples at _______ \n\n\n    */\n"
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-148674",
+                          "ap2ID": "id-148681"
+                        },
+                        {
+                          "ap2Name": "count",
+                          "ap1ID": "id-148675",
+                          "ap2ID": "id-148683"
+                        },
+                        {
+                          "ap2Name": "shape",
+                          "ap1ID": "id-148676",
+                          "ap2ID": "id-148683"
+                        },
+                        {
+                          "ap2Name": "distX",
+                          "ap1ID": "id-148677",
+                          "ap2ID": "id-148683"
+                        },
+                        {
+                          "ap2Name": "distY",
+                          "ap1ID": "id-148678",
+                          "ap2ID": "id-148683"
+                        },
+                        {
+                          "ap2Name": "distZ",
+                          "ap1ID": "id-148679",
+                          "ap2ID": "id-148683"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-148681",
+                          "ap2ID": "id-148684"
+                        },
+                        {
+                          "ap2Name": "Shape 2",
+                          "ap1ID": "id-148681",
+                          "ap2ID": "id-148685"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-148683",
+                          "ap2ID": "id-148673"
+                        },
+                        {
+                          "ap2Name": "Shape 1",
+                          "ap1ID": "id-148684",
+                          "ap2ID": "id-148685"
+                        },
+                        {
+                          "ap2Name": "shape",
+                          "ap1ID": "id-148685",
+                          "ap2ID": "id-148682"
+                        }
+                      ],
+                      "parentRepo": {
+                        "owner": "alzatin",
+                        "repoName": "Linear-Pattern",
+                        "privateRepo": false,
+                        "dateModified": "2026-06-03T16:57:00Z"
+                      },
+                      "lastReloadedFromGithubAt": 1798568410056,
+                      "unitsKey": "MM",
+                      "fileTypeVersion": 1,
+                      "scaleToProjectUnits": true
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.63,
+                      "y": 0.7,
+                      "uniqueID": "id-148736",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": -1091.7
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.78,
+                      "y": 0.5,
+                      "uniqueID": "id-148742",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": false
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148657",
+                      "ap2ID": "id-148660"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148660",
+                      "ap2ID": "id-148666"
+                    },
+                    {
+                      "ap2Name": "Geometry",
+                      "ap1ID": "id-148666",
+                      "ap2ID": "id-148687"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148687",
+                      "ap2ID": "id-148736"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-148687",
+                      "ap2ID": "id-148742"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-148736",
+                      "ap2ID": "id-148742"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-148742",
+                      "ap2ID": "id-148655"
+                    }
+                  ],
+                  "fileTypeVersion": 1
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.48,
+                  "y": 0.5,
+                  "uniqueID": "id-148748",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": true
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.62,
+                  "y": 0.5,
+                  "uniqueID": "id-148754",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 90
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 90
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.77,
+                  "y": 0.5,
+                  "uniqueID": "id-148760",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "Lath",
+                      "currentEquation": "Lath"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 32
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": ""
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "Lath",
+                    "numberNeeded": 32,
+                    "costUSD": 0,
+                    "source": ""
+                  }
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "Row",
+                  "ap1ID": "id-148540",
+                  "ap2ID": "id-148607"
+                },
+                {
+                  "ap2Name": "Row",
+                  "ap1ID": "id-148540",
+                  "ap2ID": "id-148653"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-148607",
+                  "ap2ID": "id-148748"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-148653",
+                  "ap2ID": "id-148748"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-148748",
+                  "ap2ID": "id-148754"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-148754",
+                  "ap2ID": "id-148760"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-148760",
+                  "ap2ID": "id-148538"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Difference",
+              "x": 0.62,
+              "y": 0.5,
+              "uniqueID": "id-148774",
+              "ioValues": [
+                {
+                  "name": "retain",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "remove",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0187,
+              "y": 0.3182,
+              "uniqueID": "id-148778",
+              "name": "Pole",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.2,
+              "y": 0.62,
+              "uniqueID": "id-148781",
+              "name": "Bench Tongues",
+              "ioValues": [
+                {
+                  "name": "Bench",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Lounge",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-148783",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0187,
+                  "y": 0.1136,
+                  "uniqueID": "id-148785",
+                  "name": "Bench",
+                  "type": "geometry",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0187,
+                  "y": 0.1818,
+                  "uniqueID": "id-148788",
+                  "name": "Lounge",
+                  "type": "geometry",
+                  "options": []
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.3,
+                  "y": 0.7,
+                  "uniqueID": "id-148791",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": false
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.3,
+                  "y": 0.3,
+                  "uniqueID": "id-148797",
+                  "name": "Zone At The Wall",
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-148799",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Rectangle",
+                      "x": 0.08,
+                      "y": 0.5,
+                      "uniqueID": "id-148801",
+                      "ioValues": [
+                        {
+                          "name": "x length",
+                          "ioValue": 1700
+                        },
+                        {
+                          "name": "y length",
+                          "ioValue": 75
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Extrude",
+                      "x": 0.25,
+                      "y": 0.5,
+                      "uniqueID": "id-148805",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "height",
+                          "ioValue": 65
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.42,
+                      "y": 0.35,
+                      "uniqueID": "id-148809",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": -350
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 637.5
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 405
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.42,
+                      "y": 0.65,
+                      "uniqueID": "id-148815",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": -350
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": -637.5
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 405
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.65,
+                      "y": 0.5,
+                      "uniqueID": "id-148821",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": false
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148801",
+                      "ap2ID": "id-148805"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148805",
+                      "ap2ID": "id-148809"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148805",
+                      "ap2ID": "id-148815"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-148809",
+                      "ap2ID": "id-148821"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-148815",
+                      "ap2ID": "id-148821"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-148821",
+                      "ap2ID": "id-148799"
+                    }
+                  ],
+                  "fileTypeVersion": 1
+                },
+                {
+                  "atomType": "Intersection",
+                  "x": 0.6,
+                  "y": 0.5,
+                  "uniqueID": "id-148827",
+                  "ioValues": [
+                    {
+                      "name": "geometry1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "geometry2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-148785",
+                  "ap2ID": "id-148791"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-148788",
+                  "ap2ID": "id-148791"
+                },
+                {
+                  "ap2Name": "geometry2",
+                  "ap1ID": "id-148791",
+                  "ap2ID": "id-148827"
+                },
+                {
+                  "ap2Name": "geometry1",
+                  "ap1ID": "id-148797",
+                  "ap2ID": "id-148827"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-148827",
+                  "ap2ID": "id-148783"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Assembly",
+              "x": 0.4,
+              "y": 0.75,
+              "uniqueID": "id-148831",
+              "ioValues": [
+                {
+                  "name": "makeDisjoint",
+                  "ioValue": true
+                },
+                {
+                  "name": "Shape 1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape3",
+                  "ioValue": 10
+                },
+                {
+                  "name": "Shape4",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "Bench",
+              "ap1ID": "id-148527",
+              "ap2ID": "id-148781"
+            },
+            {
+              "ap2Name": "Lounge",
+              "ap1ID": "id-148530",
+              "ap2ID": "id-148781"
+            },
+            {
+              "ap2Name": "Shape2",
+              "ap1ID": "id-148533",
+              "ap2ID": "id-148831"
+            },
+            {
+              "ap2Name": "retain",
+              "ap1ID": "id-148536",
+              "ap2ID": "id-148774"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-148774",
+              "ap2ID": "id-148525"
+            },
+            {
+              "ap2Name": "Shape3",
+              "ap1ID": "id-148778",
+              "ap2ID": "id-148831"
+            },
+            {
+              "ap2Name": "Shape 1",
+              "ap1ID": "id-148781",
+              "ap2ID": "id-148831"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-148831",
+              "ap2ID": "id-148774"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.6,
+          "y": 0.93,
+          "uniqueID": "id-148841",
+          "name": "Spray Foam",
+          "ioValues": [
+            {
+              "name": "Outline",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Foam Thickness",
+              "ioValue": 25.4
+            },
+            {
+              "name": "Chimney Board",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Pole",
+              "ioValue": 10
+            }
+          ],
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-148843",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0187,
+              "y": 0.1136,
+              "uniqueID": "id-148845",
+              "name": "Outline",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0187,
+              "y": 0.1818,
+              "uniqueID": "id-148848",
+              "name": "Foam Thickness",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0187,
+              "y": 0.25,
+              "uniqueID": "id-148851",
+              "name": "Chimney Board",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0187,
+              "y": 0.3182,
+              "uniqueID": "id-148854",
+              "name": "Pole",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.18,
+              "y": 0.4,
+              "uniqueID": "id-148857",
+              "name": "Foam Section",
+              "ioValues": [
+                {
+                  "name": "Outline",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Thickness",
+                  "ioValue": 25.4
+                }
+              ],
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-148859",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0187,
+                  "y": 0.1136,
+                  "uniqueID": "id-148861",
+                  "name": "Outline",
+                  "type": "geometry",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0187,
+                  "y": 0.1818,
+                  "uniqueID": "id-148864",
+                  "name": "Thickness",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.2,
+                  "y": 0.45,
+                  "uniqueID": "id-148867",
+                  "name": "Metal Line",
+                  "ioValues": [
+                    {
+                      "name": "Outline",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-148869",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1136,
+                      "uniqueID": "id-148871",
+                      "name": "Outline",
+                      "type": "geometry",
+                      "options": []
+                    },
+                    {
+                      "atomType": "GitHubMolecule",
+                      "x": 0.25,
+                      "y": 0.25,
+                      "uniqueID": "id-148879",
+                      "name": "Offset_2D",
+                      "ioValues": [
+                        {
+                          "name": "2D_Shape",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Offset",
+                          "ioValue": 1
+                        }
+                      ],
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 1,
+                          "y": 0.5,
+                          "uniqueID": "id-148875",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1136,
+                          "uniqueID": "id-148876",
+                          "name": "2D_Shape",
+                          "type": "geometry",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1818,
+                          "uniqueID": "id-148877",
+                          "name": "Offset",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Code",
+                          "x": 0.5,
+                          "y": 0.4,
+                          "uniqueID": "id-148878",
+                          "ioValues": [
+                            {
+                              "name": "shape",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "distance",
+                              "ioValue": 1
+                            }
+                          ],
+                          "interpreterVersion": 1,
+                          "code": "function run(shape: Assembly, distance: number = 1): Assembly {\n  const total = shape.leafCount();\n  let done = 0;\n  progress(`offsetting ${total} parts`);\n  return shape.onLeafs((leaf) => {\n    progress(`offsetting part ${done + 1}/${total}`);\n    leaf.geometry = leaf.geometry.offset(distance);\n    done++;\n    return leaf;\n  }) as Assembly;\n}",
+                          "compiledCode": "\"use strict\";\nfunction run(shape, distance = 1) {\n    const total = shape.leafCount();\n    let done = 0;\n    progress(`offsetting ${total} parts`);\n    return shape.onLeafs((leaf) => {\n        progress(`offsetting part ${done + 1}/${total}`);\n        leaf.geometry = leaf.geometry.offset(distance);\n        done++;\n        return leaf;\n    });\n}\n"
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "shape",
+                          "ap1ID": "id-148876",
+                          "ap2ID": "id-148878"
+                        },
+                        {
+                          "ap2Name": "distance",
+                          "ap1ID": "id-148877",
+                          "ap2ID": "id-148878"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-148878",
+                          "ap2ID": "id-148875"
+                        }
+                      ],
+                      "parentRepo": {
+                        "owner": "BarbourSmith",
+                        "repoName": "Offset_2D",
+                        "privateRepo": false,
+                        "dateModified": "739888"
+                      },
+                      "lastReloadedFromGithubAt": 1798568873659,
+                      "unitsKey": "MM",
+                      "fileTypeVersion": 1,
+                      "scaleToProjectUnits": true
+                    },
+                    {
+                      "atomType": "Difference",
+                      "x": 0.45,
+                      "y": 0.4,
+                      "uniqueID": "id-148891",
+                      "ioValues": [
+                        {
+                          "name": "retain",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "remove",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Rectangle",
+                      "x": 0.25,
+                      "y": 0.75,
+                      "uniqueID": "id-148895",
+                      "ioValues": [
+                        {
+                          "name": "x length",
+                          "ioValue": 4000
+                        },
+                        {
+                          "name": "y length",
+                          "ioValue": 100
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.45,
+                      "y": 0.75,
+                      "uniqueID": "id-148899",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": -50
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Difference",
+                      "x": 0.7,
+                      "y": 0.5,
+                      "uniqueID": "id-148905",
+                      "ioValues": [
+                        {
+                          "name": "retain",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "remove",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "2D_Shape",
+                      "ap1ID": "id-148871",
+                      "ap2ID": "id-148879"
+                    },
+                    {
+                      "ap2Name": "remove",
+                      "ap1ID": "id-148871",
+                      "ap2ID": "id-148891"
+                    },
+                    {
+                      "ap2Name": "retain",
+                      "ap1ID": "id-148879",
+                      "ap2ID": "id-148891"
+                    },
+                    {
+                      "ap2Name": "retain",
+                      "ap1ID": "id-148891",
+                      "ap2ID": "id-148905"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148895",
+                      "ap2ID": "id-148899"
+                    },
+                    {
+                      "ap2Name": "remove",
+                      "ap1ID": "id-148899",
+                      "ap2ID": "id-148905"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-148905",
+                      "ap2ID": "id-148869"
+                    }
+                  ],
+                  "fileTypeVersion": 1
+                },
+                {
+                  "atomType": "GitHubMolecule",
+                  "x": 0.38,
+                  "y": 0.5,
+                  "uniqueID": "id-148914",
+                  "name": "Offset_2D",
+                  "ioValues": [
+                    {
+                      "name": "2D_Shape",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Offset",
+                      "ioValue": 25.4
+                    }
+                  ],
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 1,
+                      "y": 0.5,
+                      "uniqueID": "id-148910",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1136,
+                      "uniqueID": "id-148911",
+                      "name": "2D_Shape",
+                      "type": "geometry",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1818,
+                      "uniqueID": "id-148912",
+                      "name": "Offset",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Code",
+                      "x": 0.5,
+                      "y": 0.4,
+                      "uniqueID": "id-148913",
+                      "ioValues": [
+                        {
+                          "name": "shape",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "distance",
+                          "ioValue": 25.4
+                        }
+                      ],
+                      "interpreterVersion": 1,
+                      "code": "function run(shape: Assembly, distance: number = 1): Assembly {\n  const total = shape.leafCount();\n  let done = 0;\n  progress(`offsetting ${total} parts`);\n  return shape.onLeafs((leaf) => {\n    progress(`offsetting part ${done + 1}/${total}`);\n    leaf.geometry = leaf.geometry.offset(distance);\n    done++;\n    return leaf;\n  }) as Assembly;\n}",
+                      "compiledCode": "\"use strict\";\nfunction run(shape, distance = 1) {\n    const total = shape.leafCount();\n    let done = 0;\n    progress(`offsetting ${total} parts`);\n    return shape.onLeafs((leaf) => {\n        progress(`offsetting part ${done + 1}/${total}`);\n        leaf.geometry = leaf.geometry.offset(distance);\n        done++;\n        return leaf;\n    });\n}\n"
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "shape",
+                      "ap1ID": "id-148911",
+                      "ap2ID": "id-148913"
+                    },
+                    {
+                      "ap2Name": "distance",
+                      "ap1ID": "id-148912",
+                      "ap2ID": "id-148913"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-148913",
+                      "ap2ID": "id-148910"
+                    }
+                  ],
+                  "parentRepo": {
+                    "owner": "BarbourSmith",
+                    "repoName": "Offset_2D",
+                    "privateRepo": false,
+                    "dateModified": "739888"
+                  },
+                  "lastReloadedFromGithubAt": 1798568873671,
+                  "unitsKey": "MM",
+                  "fileTypeVersion": 1,
+                  "scaleToProjectUnits": true
+                },
+                {
+                  "atomType": "Intersection",
+                  "x": 0.55,
+                  "y": 0.4,
+                  "uniqueID": "id-148926",
+                  "ioValues": [
+                    {
+                      "name": "geometry1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "geometry2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.55,
+                  "y": 0.75,
+                  "uniqueID": "id-148930",
+                  "name": "Runner Gaps",
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-148932",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Rectangle",
+                      "x": 0.08,
+                      "y": 0.5,
+                      "uniqueID": "id-148934",
+                      "ioValues": [
+                        {
+                          "name": "x length",
+                          "ioValue": 21
+                        },
+                        {
+                          "name": "y length",
+                          "ioValue": 42
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.22,
+                      "y": 0.5,
+                      "uniqueID": "id-148938",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 876.4
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "GitHubMolecule",
+                      "x": 0.4,
+                      "y": 0.5,
+                      "uniqueID": "id-148950",
+                      "name": "RotatePattern",
+                      "ioValues": [
+                        {
+                          "name": "Shape",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Number",
+                          "ioValue": 7
+                        },
+                        {
+                          "name": "Angle",
+                          "ioValue": 45
+                        }
+                      ],
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 1,
+                          "y": 0.5,
+                          "uniqueID": "id-148945",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1136,
+                          "uniqueID": "id-148946",
+                          "name": "Shape",
+                          "type": "geometry",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1818,
+                          "uniqueID": "id-148947",
+                          "name": "Number",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.25,
+                          "uniqueID": "id-148948",
+                          "name": "Angle",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Code",
+                          "x": 0.6,
+                          "y": 0.4,
+                          "uniqueID": "id-148949",
+                          "ioValues": [
+                            {
+                              "name": "shape",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "count",
+                              "ioValue": 7
+                            },
+                            {
+                              "name": "angle",
+                              "ioValue": 45
+                            }
+                          ],
+                          "interpreterVersion": 1,
+                          "code": "function run(\n  shape: Assembly,\n  count: number = 3,\n  angle: number = 20,\n) {\n  const axis: [number, number, number] = [0, 0, 1];\n  const center: [number, number, number] = [0, 0, 0];\n  const center2D: [number, number] = [center[0], center[1]];\n  const anglePerCopy = angle;\n  const shapesArray: Assembly[] = [];\n\n  for (let i = 0; i < count; i++) {\n    const rotationAngle = anglePerCopy * i;\n\n    const rotatedAssembly = new Assembly(shape).onLeafs((leaf) => {\n      if (leaf.is2D()) {\n        // For 2D shapes, rotating about the plane normal is done entirely\n        // within the plane. Do NOT also pivot the plane or the rotation doubles.\n        leaf.geometry = leaf.geometry.clone().rotate(rotationAngle, center2D);\n      } else {\n        leaf.geometry = leaf.geometry.clone().rotate(rotationAngle, center, axis);\n      }\n      return leaf;\n    });\n\n    shapesArray.push(rotatedAssembly);\n  }\n\n  return shapesArray;\n}",
+                          "compiledCode": "\"use strict\";\nfunction run(shape, count = 3, angle = 20) {\n    const axis = [0, 0, 1];\n    const center = [0, 0, 0];\n    const center2D = [center[0], center[1]];\n    const anglePerCopy = angle;\n    const shapesArray = [];\n    for (let i = 0; i < count; i++) {\n        const rotationAngle = anglePerCopy * i;\n        const rotatedAssembly = new Assembly(shape).onLeafs((leaf) => {\n            if (leaf.is2D()) {\n                // For 2D shapes, rotating about the plane normal is done entirely\n                // within the plane. Do NOT also pivot the plane or the rotation doubles.\n                leaf.geometry = leaf.geometry.clone().rotate(rotationAngle, center2D);\n            }\n            else {\n                leaf.geometry = leaf.geometry.clone().rotate(rotationAngle, center, axis);\n            }\n            return leaf;\n        });\n        shapesArray.push(rotatedAssembly);\n    }\n    return shapesArray;\n}\n"
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "shape",
+                          "ap1ID": "id-148946",
+                          "ap2ID": "id-148949"
+                        },
+                        {
+                          "ap2Name": "count",
+                          "ap1ID": "id-148947",
+                          "ap2ID": "id-148949"
+                        },
+                        {
+                          "ap2Name": "angle",
+                          "ap1ID": "id-148948",
+                          "ap2ID": "id-148949"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-148949",
+                          "ap2ID": "id-148945"
+                        }
+                      ],
+                      "parentRepo": {
+                        "owner": "BarbourSmith",
+                        "repoName": "RotatePattern",
+                        "privateRepo": false,
+                        "dateModified": "2026-09-11T21:25:18Z"
+                      },
+                      "lastReloadedFromGithubAt": 1798568874226,
+                      "unitsKey": "Inches",
+                      "fileTypeVersion": 1
+                    },
+                    {
+                      "atomType": "Rotate",
+                      "x": 0.6,
+                      "y": 0.5,
+                      "uniqueID": "id-148965",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "x-axis degrees",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "y-axis degrees",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "z-axis degrees",
+                          "ioValue": -135
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.78,
+                      "y": 0.5,
+                      "uniqueID": "id-148971",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 1000
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148934",
+                      "ap2ID": "id-148938"
+                    },
+                    {
+                      "ap2Name": "Shape",
+                      "ap1ID": "id-148938",
+                      "ap2ID": "id-148950"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148950",
+                      "ap2ID": "id-148965"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148965",
+                      "ap2ID": "id-148971"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-148971",
+                      "ap2ID": "id-148932"
+                    }
+                  ],
+                  "fileTypeVersion": 1
+                },
+                {
+                  "atomType": "Difference",
+                  "x": 0.74,
+                  "y": 0.5,
+                  "uniqueID": "id-148977",
+                  "ioValues": [
+                    {
+                      "name": "retain",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "remove",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "Outline",
+                  "ap1ID": "id-148861",
+                  "ap2ID": "id-148867"
+                },
+                {
+                  "ap2Name": "geometry2",
+                  "ap1ID": "id-148861",
+                  "ap2ID": "id-148926"
+                },
+                {
+                  "ap2Name": "Offset",
+                  "ap1ID": "id-148864",
+                  "ap2ID": "id-148914"
+                },
+                {
+                  "ap2Name": "2D_Shape",
+                  "ap1ID": "id-148867",
+                  "ap2ID": "id-148914"
+                },
+                {
+                  "ap2Name": "geometry1",
+                  "ap1ID": "id-148914",
+                  "ap2ID": "id-148926"
+                },
+                {
+                  "ap2Name": "retain",
+                  "ap1ID": "id-148926",
+                  "ap2ID": "id-148977"
+                },
+                {
+                  "ap2Name": "remove",
+                  "ap1ID": "id-148930",
+                  "ap2ID": "id-148977"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-148977",
+                  "ap2ID": "id-148859"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.33,
+              "y": 0.4,
+              "uniqueID": "id-148981",
+              "name": "Foam Between Ribs",
+              "ioValues": [
+                {
+                  "name": "Section",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-148983",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0187,
+                  "y": 0.1136,
+                  "uniqueID": "id-148985",
+                  "name": "Section",
+                  "type": "geometry",
+                  "options": []
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.25,
+                  "y": 0.35,
+                  "uniqueID": "id-148988",
+                  "name": "Room Bays",
+                  "ioValues": [
+                    {
+                      "name": "Section",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-148990",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1136,
+                      "uniqueID": "id-148992",
+                      "name": "Section",
+                      "type": "geometry",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Extrude",
+                      "x": 0.25,
+                      "y": 0.5,
+                      "uniqueID": "id-148995",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "height",
+                          "ioValue": 382
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.42,
+                      "y": 0.5,
+                      "uniqueID": "id-148999",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": -1198.5
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "GitHubMolecule",
+                      "x": 0.62,
+                      "y": 0.5,
+                      "uniqueID": "id-149020",
+                      "name": "Linear-Pattern",
+                      "ioValues": [
+                        {
+                          "name": "Number",
+                          "ioValue": 6
+                        },
+                        {
+                          "name": "Geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "distX",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "distY",
+                          "ioValue": 0,
+                          "currentEquation": "0"
+                        },
+                        {
+                          "name": "distZ",
+                          "ioValue": 403
+                        }
+                      ],
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-149006",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Rectangle",
+                          "x": 0.2798,
+                          "y": 0.2117,
+                          "uniqueID": "id-149007",
+                          "ioValues": [
+                            {
+                              "name": "x length",
+                              "ioValue": 10
+                            },
+                            {
+                              "name": "y length",
+                              "ioValue": 10
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1136,
+                          "uniqueID": "id-149008",
+                          "name": "Number",
+                          "type": "number",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1818,
+                          "uniqueID": "id-149009",
+                          "name": "Geometry",
+                          "type": "geometry",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.25,
+                          "uniqueID": "id-149010",
+                          "name": "distX",
+                          "type": "number",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.3182,
+                          "uniqueID": "id-149011",
+                          "name": "distY",
+                          "type": "number",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.3863,
+                          "uniqueID": "id-149012",
+                          "name": "distZ",
+                          "type": "number",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Readme",
+                          "x": 0.7795,
+                          "y": 0.2788,
+                          "uniqueID": "id-149013",
+                          "name": "README",
+                          "ioValues": [
+                            {
+                              "name": "value",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ],
+                          "readMeText": "Readme text here",
+                          "global": true
+                        },
+                        {
+                          "atomType": "Extrude",
+                          "x": 0.38,
+                          "y": 0.2896,
+                          "uniqueID": "id-149014",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "height",
+                              "ioValue": 10
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Code",
+                          "x": 0.6035,
+                          "y": 0.2143,
+                          "uniqueID": "id-149015",
+                          "ioValues": [
+                            {
+                              "name": "shape",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "count",
+                              "ioValue": 5
+                            },
+                            {
+                              "name": "distX",
+                              "ioValue": 20
+                            },
+                            {
+                              "name": "distY",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "distZ",
+                              "ioValue": 0
+                            }
+                          ],
+                          "interpreterVersion": 1,
+                          "code": "\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(\n  shape: Assembly,\n  count: number = 5,\n  distX: number = 10,\n  distY: number = 0,\n  distZ: number = 0           \n) {\n  let shapesArray = [];\n  for (let i = 0; i < count; i++) {\n    const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n      if (leaf.is2D()) {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i)\n        leaf.plane = leaf.plane.translateZ(distZ * i)\n      } else {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i)\n      }\n      return leaf;\n    })\n    shapesArray.push(offsetAssembly)\n  }\n  return shapesArray;\n}\n",
+                          "compiledCode": "\"use strict\";\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(shape, count = 5, distX = 10, distY = 0, distZ = 0) {\n    let shapesArray = [];\n    for (let i = 0; i < count; i++) {\n        const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n            if (leaf.is2D()) {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i);\n                leaf.plane = leaf.plane.translateZ(distZ * i);\n            }\n            else {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i);\n            }\n            return leaf;\n        });\n        shapesArray.push(offsetAssembly);\n    }\n    return shapesArray;\n}\n"
+                        },
+                        {
+                          "atomType": "Code",
+                          "x": 0.4012,
+                          "y": 0.6829,
+                          "uniqueID": "id-149016",
+                          "ioValues": [
+                            {
+                              "name": "shape",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "count",
+                              "ioValue": 6
+                            },
+                            {
+                              "name": "distX",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "distY",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "distZ",
+                              "ioValue": 403
+                            }
+                          ],
+                          "interpreterVersion": 1,
+                          "code": "\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(\n  shape: Assembly,\n  count: number = 5,\n  distX: number = 10,\n  distY: number = 0,\n  distZ: number = 0\n) {\n  let shapesArray = [];\n  for (let i = 0; i < count; i++) {\n    const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n      if (leaf.is2D()) {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i)\n        leaf.plane = leaf.plane.translateZ(distZ * i)\n      } else {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i)\n      }\n      return leaf;\n    })\n    shapesArray.push(offsetAssembly)\n  }\n  return shapesArray;\n}\n",
+                          "compiledCode": "\"use strict\";\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(shape, count = 5, distX = 10, distY = 0, distZ = 0) {\n    let shapesArray = [];\n    for (let i = 0; i < count; i++) {\n        const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n            if (leaf.is2D()) {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i);\n                leaf.plane = leaf.plane.translateZ(distZ * i);\n            }\n            else {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i);\n            }\n            return leaf;\n        });\n        shapesArray.push(offsetAssembly);\n    }\n    return shapesArray;\n}\n"
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.459,
+                          "y": 0.4143,
+                          "uniqueID": "id-149017",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 3
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 9
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Assembly",
+                          "x": 0.5247,
+                          "y": 0.4743,
+                          "uniqueID": "id-149018",
+                          "ioValues": [
+                            {
+                              "name": "makeDisjoint",
+                              "ioValue": true
+                            },
+                            {
+                              "name": "Shape 1",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape 2",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Code",
+                          "x": 0.679,
+                          "y": 0.2171,
+                          "uniqueID": "id-149019",
+                          "ioValues": [
+                            {
+                              "name": "Shape",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Number",
+                              "ioValue": 5
+                            },
+                            {
+                              "name": "distX",
+                              "ioValue": 10
+                            },
+                            {
+                              "name": "distY",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "distZ",
+                              "ioValue": 0
+                            }
+                          ],
+                          "interpreterVersion": 0,
+                          "code": "// Example Code\nconst Inputs = [\n  { inputName: \"Shape\", type: \"geometry\", defaultValue: null },\n  { inputName: \"Number\", type: \"number\", defaultValue: 5 },\n  { inputName: \"distX\", type: \"number\", defaultValue: 10 },\n    { inputName: \"distY\", type: \"number\", defaultValue: 0 },\n    { inputName: \"distZ\", type: \"number\", defaultValue: 0 }\n];\n\nlet shapesArray = [];\nfor (let i = 0; i < Number; i++) {\n    let rotatedShape = await Move(Shape, distX * i, distY * i,distZ * i);\n    shapesArray.push(rotatedShape);\n}\n\nlet assembledShape = await Assembly(shapesArray)\n\nreturn assembledShape;\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n    /**\n    To Use the Code Atom, enter your inputs to the input list a.e Inputs:[shape, height]\n    If your input is connected to another atom with a replicad geometry you can access its geometry by looking up its ID in your library. a.e library[Input1].geometry[0] \n    Use any replicad available methods to modify your geometry. Learn more about all of the available methods at \n    https://replicad.xyz/docs/introapp/UserGuide.html \n    Return a replicad object that includes geometry, color, tags and plane. \n\n\n    Example Code Atom:\n\n      Inputs:[shape, x];\n\n      let finalShape = library[shape].geometry[0].clone.translate[x,0,0]\n\n      return {geometry: finalShape, color: library[shape].color, plane: library[shape].plane, tags: library[shape].tags }\n\n      - See more examples at _______ \n\n\n    */\n"
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-149007",
+                          "ap2ID": "id-149014"
+                        },
+                        {
+                          "ap2Name": "count",
+                          "ap1ID": "id-149008",
+                          "ap2ID": "id-149016"
+                        },
+                        {
+                          "ap2Name": "shape",
+                          "ap1ID": "id-149009",
+                          "ap2ID": "id-149016"
+                        },
+                        {
+                          "ap2Name": "distX",
+                          "ap1ID": "id-149010",
+                          "ap2ID": "id-149016"
+                        },
+                        {
+                          "ap2Name": "distY",
+                          "ap1ID": "id-149011",
+                          "ap2ID": "id-149016"
+                        },
+                        {
+                          "ap2Name": "distZ",
+                          "ap1ID": "id-149012",
+                          "ap2ID": "id-149016"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-149014",
+                          "ap2ID": "id-149017"
+                        },
+                        {
+                          "ap2Name": "Shape 2",
+                          "ap1ID": "id-149014",
+                          "ap2ID": "id-149018"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-149016",
+                          "ap2ID": "id-149006"
+                        },
+                        {
+                          "ap2Name": "Shape 1",
+                          "ap1ID": "id-149017",
+                          "ap2ID": "id-149018"
+                        },
+                        {
+                          "ap2Name": "shape",
+                          "ap1ID": "id-149018",
+                          "ap2ID": "id-149015"
+                        }
+                      ],
+                      "parentRepo": {
+                        "owner": "alzatin",
+                        "repoName": "Linear-Pattern",
+                        "privateRepo": false,
+                        "dateModified": "2026-06-03T16:57:00Z"
+                      },
+                      "lastReloadedFromGithubAt": 1798568874924,
+                      "unitsKey": "MM",
+                      "fileTypeVersion": 1,
+                      "scaleToProjectUnits": true
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148992",
+                      "ap2ID": "id-148995"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148995",
+                      "ap2ID": "id-148999"
+                    },
+                    {
+                      "ap2Name": "Geometry",
+                      "ap1ID": "id-148999",
+                      "ap2ID": "id-149020"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-149020",
+                      "ap2ID": "id-148990"
+                    }
+                  ],
+                  "fileTypeVersion": 1
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.25,
+                  "y": 0.65,
+                  "uniqueID": "id-149069",
+                  "name": "Overhang Bays",
+                  "ioValues": [
+                    {
+                      "name": "Section",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-149071",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1136,
+                      "uniqueID": "id-149073",
+                      "name": "Section",
+                      "type": "geometry",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Extrude",
+                      "x": 0.25,
+                      "y": 0.5,
+                      "uniqueID": "id-149076",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "height",
+                          "ioValue": 102.5
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.45,
+                      "y": 0.35,
+                      "uniqueID": "id-149080",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 1257.1
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.45,
+                      "y": 0.65,
+                      "uniqueID": "id-149086",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": -1359.6
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.68,
+                      "y": 0.5,
+                      "uniqueID": "id-149092",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": false
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-149073",
+                      "ap2ID": "id-149076"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-149076",
+                      "ap2ID": "id-149080"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-149076",
+                      "ap2ID": "id-149086"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-149080",
+                      "ap2ID": "id-149092"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-149086",
+                      "ap2ID": "id-149092"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-149092",
+                      "ap2ID": "id-149071"
+                    }
+                  ],
+                  "fileTypeVersion": 1
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.5,
+                  "y": 0.5,
+                  "uniqueID": "id-149098",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": true
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.7,
+                  "y": 0.5,
+                  "uniqueID": "id-149104",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 90
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 90
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "Section",
+                  "ap1ID": "id-148985",
+                  "ap2ID": "id-148988"
+                },
+                {
+                  "ap2Name": "Section",
+                  "ap1ID": "id-148985",
+                  "ap2ID": "id-149069"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-148988",
+                  "ap2ID": "id-149098"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-149069",
+                  "ap2ID": "id-149098"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-149098",
+                  "ap2ID": "id-149104"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-149104",
+                  "ap2ID": "id-148983"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Assembly",
+              "x": 0.33,
+              "y": 0.8,
+              "uniqueID": "id-149110",
+              "ioValues": [
+                {
+                  "name": "makeDisjoint",
+                  "ioValue": false
+                },
+                {
+                  "name": "Shape 1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape2",
+                  "ioValue": 10
+                },
+                {
+                  "name": "Shape3",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Difference",
+              "x": 0.5,
+              "y": 0.5,
+              "uniqueID": "id-149116",
+              "ioValues": [
+                {
+                  "name": "retain",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "remove",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Color",
+              "x": 0.65,
+              "y": 0.5,
+              "uniqueID": "id-149120",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "selectedColor": "Custom",
+              "customColor": "#f2e2a4"
+            },
+            {
+              "atomType": "Add-BOM-Tag",
+              "x": 0.8,
+              "y": 0.5,
+              "uniqueID": "id-149123",
+              "name": "Add BOM Tag",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Item Name",
+                  "ioValue": "Spray foam, 1 in (25 mm) thick, in board feet",
+                  "currentEquation": "Spray foam, 1 in (25 mm) thick, in board feet"
+                },
+                {
+                  "name": "Number Needed",
+                  "ioValue": 145
+                },
+                {
+                  "name": "Cost (USD)",
+                  "ioValue": 0
+                },
+                {
+                  "name": "Source Link",
+                  "ioValue": ""
+                }
+              ],
+              "BOMitem": {
+                "BOMitemName": "Spray foam, 1 in (25 mm) thick, in board feet",
+                "numberNeeded": 145,
+                "costUSD": 0,
+                "source": ""
+              }
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "Outline",
+              "ap1ID": "id-148845",
+              "ap2ID": "id-148857"
+            },
+            {
+              "ap2Name": "Thickness",
+              "ap1ID": "id-148848",
+              "ap2ID": "id-148857"
+            },
+            {
+              "ap2Name": "Shape 1",
+              "ap1ID": "id-148851",
+              "ap2ID": "id-149110"
+            },
+            {
+              "ap2Name": "Shape2",
+              "ap1ID": "id-148854",
+              "ap2ID": "id-149110"
+            },
+            {
+              "ap2Name": "Section",
+              "ap1ID": "id-148857",
+              "ap2ID": "id-148981"
+            },
+            {
+              "ap2Name": "retain",
+              "ap1ID": "id-148981",
+              "ap2ID": "id-149116"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-149110",
+              "ap2ID": "id-149116"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-149116",
+              "ap2ID": "id-149120"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-149120",
+              "ap2ID": "id-149123"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-149123",
+              "ap2ID": "id-148843"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Molecule",
           "x": 0.7178,
           "y": 0.4047,
           "uniqueID": "id-15356",
@@ -43667,6 +47044,22 @@
               "topLevel": false,
               "allAtoms": [
                 {
+                  "atomType": "Tag",
+                  "x": 0.85,
+                  "y": 0.35,
+                  "uniqueID": "id-148838",
+                  "name": "Pole",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "tags": [
+                    "Pole"
+                  ]
+                },
+                {
                   "atomType": "Output",
                   "x": 1,
                   "y": 0.5,
@@ -44308,6 +47701,11 @@
               ],
               "allConnectors": [
                 {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-148838",
+                  "ap2ID": "id-26217"
+                },
+                {
                   "ap2Name": "geometry",
                   "ap1ID": "id-26240",
                   "ap2ID": "id-26296"
@@ -44348,9 +47746,9 @@
                   "ap2ID": "id-26329"
                 },
                 {
-                  "ap2Name": "number or geometry",
+                  "ap2Name": "geometry",
                   "ap1ID": "id-26329",
-                  "ap2ID": "id-26217"
+                  "ap2ID": "id-148838"
                 }
               ],
               "fileTypeVersion": 1
@@ -46413,6 +49811,11 @@
           "ap2ID": "2ede00f0-ba12-4a6b-8ffb-f770367f92cc"
         },
         {
+          "ap2Name": "Lounge",
+          "ap1ID": "id-135285",
+          "ap2ID": "id-148523"
+        },
+        {
           "ap2Name": "geometry",
           "ap1ID": "id-135463",
           "ap2ID": "id-30916"
@@ -46433,6 +49836,11 @@
           "ap2ID": "id-148479"
         },
         {
+          "ap2Name": "Outline",
+          "ap1ID": "id-147893",
+          "ap2ID": "id-148841"
+        },
+        {
           "ap2Name": "New Envlope",
           "ap1ID": "id-147993",
           "ap2ID": "7f54861d-e0f1-4946-b14c-080851e157de"
@@ -46448,6 +49856,16 @@
           "ap2ID": "2ede00f0-ba12-4a6b-8ffb-f770367f92cc"
         },
         {
+          "ap2Name": "Chimney Board",
+          "ap1ID": "id-148479",
+          "ap2ID": "id-148523"
+        },
+        {
+          "ap2Name": "Chimney Board",
+          "ap1ID": "id-148479",
+          "ap2ID": "id-148841"
+        },
+        {
           "ap2Name": "geometry",
           "ap1ID": "id-148517",
           "ap2ID": "63c8e0a8-8199-47fa-a620-8f3f4bec0b56"
@@ -46461,6 +49879,11 @@
           "ap2Name": "Shape 7",
           "ap1ID": "id-30916",
           "ap2ID": "2ede00f0-ba12-4a6b-8ffb-f770367f92cc"
+        },
+        {
+          "ap2Name": "Bench",
+          "ap1ID": "id-30916",
+          "ap2ID": "id-148523"
         },
         {
           "ap2Name": "number or geometry",
