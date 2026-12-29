@@ -38950,6 +38950,14 @@
             {
               "name": "Shape3",
               "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape4",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape5",
+              "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
         },
@@ -38974,7 +38982,7 @@
             },
             {
               "name": "Pole",
-              "ioValue": 10
+              "ioValue": "__GEOMETRY_INPUT__"
             }
           ],
           "topLevel": false,
@@ -40627,7 +40635,7 @@
                 },
                 {
                   "name": "Shape3",
-                  "ioValue": 10
+                  "ioValue": "__GEOMETRY_INPUT__"
                 },
                 {
                   "name": "Shape4",
@@ -40701,7 +40709,7 @@
             },
             {
               "name": "Pole",
-              "ioValue": 10
+              "ioValue": "__GEOMETRY_INPUT__"
             }
           ],
           "topLevel": false,
@@ -42201,7 +42209,7 @@
                 },
                 {
                   "name": "Shape2",
-                  "ioValue": 10
+                  "ioValue": "__GEOMETRY_INPUT__"
                 },
                 {
                   "name": "Shape3",
@@ -42329,6 +42337,25 @@
             }
           ],
           "fileTypeVersion": 1
+        },
+        {
+          "atomType": "ExtractTag",
+          "x": 0.52,
+          "y": 0.86,
+          "uniqueID": "id-149130",
+          "name": "Extract Pole",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "tagIndex": 0,
+          "selectedTags": [
+            "Pole"
+          ],
+          "includeUntagged": false,
+          "notKeepOut": false
         },
         {
           "atomType": "Molecule",
@@ -49871,9 +49898,34 @@
           "ap2ID": "63c8e0a8-8199-47fa-a620-8f3f4bec0b56"
         },
         {
+          "ap2Name": "Shape4",
+          "ap1ID": "id-148523",
+          "ap2ID": "id-148517"
+        },
+        {
+          "ap2Name": "Shape3",
+          "ap1ID": "id-148841",
+          "ap2ID": "id-148517"
+        },
+        {
+          "ap2Name": "Pole",
+          "ap1ID": "id-149130",
+          "ap2ID": "id-148523"
+        },
+        {
+          "ap2Name": "Pole",
+          "ap1ID": "id-149130",
+          "ap2ID": "id-148841"
+        },
+        {
           "ap2Name": "Shape 1",
           "ap1ID": "id-15356",
           "ap2ID": "id-148517"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-15356",
+          "ap2ID": "id-149130"
         },
         {
           "ap2Name": "Shape 7",

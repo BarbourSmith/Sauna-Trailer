@@ -7,15 +7,16 @@
 |Floor Tile|3|$0.00||
 |5x14mm wood screw|10|$0.00||
 |LED Light Strip|2|$0.00||
-|Lath|2|$0.00||
+|Lath|286|$0.00||
 |36 Inch Aluminum Sheet|2|$112.00||
 |Door Hinge|2|$0.00||
 |50.8mm 1/4 20 bolt|8|$4.00||
 |End Cap|1|$0.00||
 |Corrugated metal roofing, dark grey, 76 mm (3 in) waves: covers 2.77 m long x 5.05 m around|1|$0.00||
+|Spray foam, 1 in (25 mm) thick, in board feet|145|$0.00||
 |Razo White Oak Wood Floor Register, Drop in Vent Cover with Damper|1|$25.50|[Amazon](https://www.amazon.com/Razo-Register-Opening-Thickness-Unfinished/dp/B0BLYWKLPW/ref=sr_1_4_sspa?crid=87PNO3LVJSSZ&dib=eyJ2IjoiMSJ9.98KO7YhoQRsLBqLqLQeeS7Tdf_J5PMeerdK8YISpDAhR_JT_7Sb7fycsvamRaK6V9sQ1zwVXBCI0CDbYWnfx42pNBJckrOaKuf4gsAdT-u6XV-DY4YViQUGmbhtkW1gBtu3TxZUU0wOTnGMGTv8CCWfrRHxrO3bORNp7nhk1fIRGnLZLkfOpEvj_HYwX-sQXDGV1tJVQfAJjoHB0GwwArCU-9Gx0W7TXvUwIDFq1qSpxKzIE1MmtTaa7uJmCzLN6Joxd65D4rhu8l4r1z_Whc2g_2Rg_m14zeoXudag35Pg.sLiT_7Q3PXPzndU4hLyUVunyYRqSzBTxzEHkz8IXu_Y&dib_tag=se&keywords=wood%2Bfloor%2Bregister%2Bdamper&qid=1769193267&sprefix=wood%2Bfloor%2Bregister%2Bdampe%2Caps%2C184&sr=8-4-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&tag=maslowcnc01-20)|
 |1/4-20 hex nut, zinc|8|$1.36|https://www.homedepot.com/p/Everbilt-1-4-in-20-Zinc-Hex-Nut-10-Pack-824561/314745701|
 |1/4 in x 1-1/4 in fender washer, zinc|16|$4.48|https://www.homedepot.com/p/Everbilt-1-4-in-x-1-1-4-in-Zinc-Plated-Steel-Fender-Washer-6-per-Pack-802421/204276338|
-|Total: |105|$147.34| |
+|Total: |534|$147.34| |
 
 _Amazon links in this list are affiliate links to fund development_
