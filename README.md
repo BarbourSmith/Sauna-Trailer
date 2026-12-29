@@ -12,7 +12,5 @@
 
 Readme text here
 
-__GEOMETRY_INPUT__
-
 
 

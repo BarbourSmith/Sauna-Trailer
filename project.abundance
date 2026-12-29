@@ -5491,6 +5491,10 @@
           "name": "Split Apart",
           "ioValues": [
             {
+              "name": "Geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
               "name": "Wood Thickness",
               "ioValue": 12
             }
@@ -5515,7 +5519,7 @@
               "y": 0.1136,
               "uniqueID": 1739773901139,
               "name": "Geometry",
-              "type": "number",
+              "type": "geometry",
               "options": []
             },
             {
@@ -5537,6 +5541,10 @@
                 {
                   "name": "Wood Thickness",
                   "ioValue": 12
+                },
+                {
+                  "name": "Geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ],
               "topLevel": false,
@@ -5553,7 +5561,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -1250.46
+                      "ioValue": -1249.6
                     },
                     {
                       "name": "yDist",
@@ -5579,6 +5587,7 @@
                   "y": 0.1818,
                   "uniqueID": 1739774127060,
                   "name": "Geometry",
+                  "type": "geometry",
                   "options": []
                 },
                 {
@@ -5725,10 +5734,6 @@
                     },
                     {
                       "name": "Shape 15",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "Shape16",
                       "ioValue": "__GEOMETRY_INPUT__"
                     }
                   ]
@@ -6262,14 +6267,14 @@
                   "x": 0.5,
                   "y": 0.1,
                   "uniqueID": "51095c2b-ed60-4533-9f38-a3b53b4cb068",
-                  "name": "1209.0+(2*T)+17.46",
+                  "name": "1209.0+(2*T)+16.6",
                   "ioValues": [
                     {
                       "name": "T",
                       "ioValue": 12
                     }
                   ],
-                  "currentEquation": "1209.0+(2*T)+17.46"
+                  "currentEquation": "1209.0+(2*T)+16.6"
                 },
                 {
                   "atomType": "Assembly",
@@ -6304,7 +6309,7 @@
                   "ioValues": [
                     {
                       "name": "X",
-                      "ioValue": 1250.46
+                      "ioValue": 1249.6
                     }
                   ],
                   "currentEquation": "-1*X"
@@ -6407,11 +6412,11 @@
                       "ioValues": [
                         {
                           "name": "Number",
-                          "ioValue": 8
+                          "ioValue": 5
                         },
                         {
                           "name": "Angle",
-                          "ioValue": 45
+                          "ioValue": 72
                         }
                       ],
                       "topLevel": false,
@@ -6428,11 +6433,11 @@
                             },
                             {
                               "name": "Number",
-                              "ioValue": 8
+                              "ioValue": 5
                             },
                             {
                               "name": "Angle",
-                              "ioValue": 45
+                              "ioValue": 72
                             }
                           ],
                           "interpreterVersion": 0,
@@ -6620,7 +6625,7 @@
                         },
                         {
                           "name": "Angle",
-                          "ioValue": 45
+                          "ioValue": 72
                         }
                       ],
                       "topLevel": false,
@@ -6642,7 +6647,7 @@
                           "ioValues": [
                             {
                               "name": "angle",
-                              "ioValue": 45
+                              "ioValue": 72
                             },
                             {
                               "name": "height",
@@ -6819,7 +6824,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 1250.46
+                      "ioValue": 1249.6
                     },
                     {
                       "name": "yDist",
@@ -6904,31 +6909,6 @@
                 },
                 {
                   "atomType": "Move",
-                  "x": 0.5,
-                  "y": 0.2,
-                  "uniqueID": "c0a048f0-1202-4809-9c12-4a0d7263fb1e",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "xDist",
-                      "ioValue": 1371.6,
-                      "currentEquation": "2743.2/2"
-                    },
-                    {
-                      "name": "yDist",
-                      "ioValue": 0
-                    },
-                    {
-                      "name": "zDist",
-                      "ioValue": 0
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Move",
                   "x": 0.3,
                   "y": 0.4,
                   "uniqueID": "d2b9ddf1-10f2-4e19-bce8-1e043d5e4c07",
@@ -6940,31 +6920,6 @@
                     {
                       "name": "xDist",
                       "ioValue": -1000
-                    },
-                    {
-                      "name": "yDist",
-                      "ioValue": 0
-                    },
-                    {
-                      "name": "zDist",
-                      "ioValue": 0
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Move",
-                  "x": 0.5,
-                  "y": 0.4,
-                  "uniqueID": "e4ce1677-43a7-4b4d-9500-a98b852f9817",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "xDist",
-                      "ioValue": -1371.6,
-                      "currentEquation": "-2743.2/2"
                     },
                     {
                       "name": "yDist",
@@ -6990,6 +6945,933 @@
                   ],
                   "tags": [
                     "Ring Wood"
+                  ]
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.42,
+                  "y": 0.22,
+                  "uniqueID": "id-148122",
+                  "name": "End Rings",
+                  "ioValues": [
+                    {
+                      "name": "Geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Ply Thickness",
+                      "ioValue": 12
+                    }
+                  ],
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-148124",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1136,
+                      "uniqueID": "id-148126",
+                      "name": "Geometry",
+                      "type": "geometry",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1818,
+                      "uniqueID": "id-148129",
+                      "name": "Ply Thickness",
+                      "type": "number",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Molecule",
+                      "x": 0.18,
+                      "y": 0.6,
+                      "uniqueID": "id-148132",
+                      "name": "Layer Blanks",
+                      "ioValues": [
+                        {
+                          "name": "Ply Thickness",
+                          "ioValue": 12
+                        }
+                      ],
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-148134",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1136,
+                          "uniqueID": "id-148136",
+                          "name": "Ply Thickness",
+                          "type": "number",
+                          "options": []
+                        },
+                        {
+                          "atomType": "GitHubMolecule",
+                          "x": 0.22,
+                          "y": 0.5,
+                          "uniqueID": "id-148145",
+                          "name": "Isosceles-Triangle---Angle",
+                          "ioValues": [
+                            {
+                              "name": "Angle",
+                              "ioValue": 72
+                            },
+                            {
+                              "name": "Height",
+                              "ioValue": 2000
+                            },
+                            {
+                              "name": "Thickness",
+                              "ioValue": 12
+                            }
+                          ],
+                          "topLevel": false,
+                          "allAtoms": [
+                            {
+                              "atomType": "Output",
+                              "x": 0.98,
+                              "y": 0.5,
+                              "uniqueID": "id-148140",
+                              "ioValues": [
+                                {
+                                  "name": "number or geometry",
+                                  "ioValue": "__GEOMETRY_INPUT__"
+                                }
+                              ]
+                            },
+                            {
+                              "atomType": "Code",
+                              "x": 0.4934,
+                              "y": 0.4609,
+                              "uniqueID": "id-148141",
+                              "ioValues": [
+                                {
+                                  "name": "angle",
+                                  "ioValue": 72
+                                },
+                                {
+                                  "name": "height",
+                                  "ioValue": 2000
+                                },
+                                {
+                                  "name": "thickness",
+                                  "ioValue": 12
+                                }
+                              ],
+                              "interpreterVersion": 0,
+                              "code": " \n      //Inputs:[angle, height, thickness]\n      //This defines the molecules inputs and creates variables with the same names which can be referenced in the code\n    \n      \n      //We can also create a new shape from scratch\n      let createdRectangle = replicad.drawRectangle(5,7)\n      //This is the plane we are going to put our new shape on\n      const newPlane = new replicad.Plane().pivot(0, 'Y');\n      //And we extrude the shape to make it 3D\n      let createdShape = createdRectangle.sketchOnPlane(newPlane).extrude(height)\n\n      let angleRad = angle * Math.PI / 180;\n      let base = 2 * height * Math.tan(angleRad / 2);\n\n      const triangle = replicad.draw([-base/2, 0])\n              .lineTo([base/2, 0])\n              .lineTo([0, height])\n              .close()\n              .sketchOnPlane()\n              .extrude(thickness)\n      \n      //For our new geometry we need to define the tags, color, plane, etc\n      let shape2 = {\n          geometry: [triangle], \n          tags: [\"aTag\"],\n          color: '#A3CE5B',\n          plane: newPlane,\n          bom: []\n      }\n      \n      //Then we can return our created shape in just the same way\n      return shape2\n \n      \n      \n          /**\n          To Use the Code Atom, enter your inputs to the input list a.e Inputs:[shape, height]\n          If your input is connected to another atom with a replicad geometry you can access its geometry by looking up its ID in your library. a.e library[Input1].geometry[0] \n          Use any replicad available methods to modify your geometry. Learn more about all of the available methods at \n          https://replicad.xyz/docs/introapp/UserGuide.html \n          Return a replicad object that includes geometry, color, tags and plane. \n      \n      \n          Example Code Atom:\n      \n            Inputs:[shape, x];\n      \n            let finalShape = library[shape].geometry[0].clone.translate[x,0,0]\n      \n            return {geometry: finalShape, color: library[shape].color, plane: library[shape].plane, tags: library[shape].tags }\n      \n            - See more examples at _______ \n      \n      \n          */\n      "
+                            },
+                            {
+                              "atomType": "Input",
+                              "x": 0.0187,
+                              "y": 0.1136,
+                              "uniqueID": "id-148142",
+                              "name": "Angle",
+                              "type": "number",
+                              "options": []
+                            },
+                            {
+                              "atomType": "Input",
+                              "x": 0.0187,
+                              "y": 0.1818,
+                              "uniqueID": "id-148143",
+                              "name": "Height",
+                              "type": "number",
+                              "options": []
+                            },
+                            {
+                              "atomType": "Input",
+                              "x": 0.0187,
+                              "y": 0.25,
+                              "uniqueID": "id-148144",
+                              "name": "Thickness",
+                              "type": "number",
+                              "options": []
+                            }
+                          ],
+                          "allConnectors": [
+                            {
+                              "ap2Name": "number or geometry",
+                              "ap1ID": "id-148141",
+                              "ap2ID": "id-148140"
+                            },
+                            {
+                              "ap2Name": "angle",
+                              "ap1ID": "id-148142",
+                              "ap2ID": "id-148141"
+                            },
+                            {
+                              "ap2Name": "height",
+                              "ap1ID": "id-148143",
+                              "ap2ID": "id-148141"
+                            },
+                            {
+                              "ap2Name": "thickness",
+                              "ap1ID": "id-148144",
+                              "ap2ID": "id-148141"
+                            }
+                          ],
+                          "parentRepo": {
+                            "owner": "BarbourSmith",
+                            "repoName": "Isosceles-Triangle---Angle",
+                            "privateRepo": false
+                          },
+                          "lastReloadedFromGithubAt": 1798565295909,
+                          "unitsKey": "MM",
+                          "fileTypeVersion": 1,
+                          "scaleToProjectUnits": true
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.38,
+                          "y": 0.5,
+                          "uniqueID": "id-148160",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": -2000
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "GitHubMolecule",
+                          "x": 0.55,
+                          "y": 0.5,
+                          "uniqueID": "id-148172",
+                          "name": "RotatePattern",
+                          "ioValues": [
+                            {
+                              "name": "Shape",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Number",
+                              "ioValue": 5,
+                              "currentEquation": "5"
+                            },
+                            {
+                              "name": "Angle",
+                              "ioValue": 72
+                            }
+                          ],
+                          "topLevel": false,
+                          "allAtoms": [
+                            {
+                              "atomType": "Output",
+                              "x": 1,
+                              "y": 0.5,
+                              "uniqueID": "id-148167",
+                              "ioValues": [
+                                {
+                                  "name": "number or geometry",
+                                  "ioValue": "__GEOMETRY_INPUT__"
+                                }
+                              ]
+                            },
+                            {
+                              "atomType": "Input",
+                              "x": 0.0187,
+                              "y": 0.1136,
+                              "uniqueID": "id-148168",
+                              "name": "Shape",
+                              "type": "geometry",
+                              "options": []
+                            },
+                            {
+                              "atomType": "Input",
+                              "x": 0.0187,
+                              "y": 0.1818,
+                              "uniqueID": "id-148169",
+                              "name": "Number",
+                              "options": []
+                            },
+                            {
+                              "atomType": "Input",
+                              "x": 0.0187,
+                              "y": 0.25,
+                              "uniqueID": "id-148170",
+                              "name": "Angle",
+                              "options": []
+                            },
+                            {
+                              "atomType": "Code",
+                              "x": 0.6,
+                              "y": 0.4,
+                              "uniqueID": "id-148171",
+                              "ioValues": [
+                                {
+                                  "name": "shape",
+                                  "ioValue": "__GEOMETRY_INPUT__"
+                                },
+                                {
+                                  "name": "count",
+                                  "ioValue": 5
+                                },
+                                {
+                                  "name": "angle",
+                                  "ioValue": 72
+                                }
+                              ],
+                              "interpreterVersion": 1,
+                              "code": "function run(\n  shape: Assembly,\n  count: number = 3,\n  angle: number = 20,\n) {\n  const axis: [number, number, number] = [0, 0, 1];\n  const center: [number, number, number] = [0, 0, 0];\n  const center2D: [number, number] = [center[0], center[1]];\n  const anglePerCopy = angle;\n  const shapesArray: Assembly[] = [];\n\n  for (let i = 0; i < count; i++) {\n    const rotationAngle = anglePerCopy * i;\n\n    const rotatedAssembly = new Assembly(shape).onLeafs((leaf) => {\n      if (leaf.is2D()) {\n        // For 2D shapes, rotating about the plane normal is done entirely\n        // within the plane. Do NOT also pivot the plane or the rotation doubles.\n        leaf.geometry = leaf.geometry.clone().rotate(rotationAngle, center2D);\n      } else {\n        leaf.geometry = leaf.geometry.clone().rotate(rotationAngle, center, axis);\n      }\n      return leaf;\n    });\n\n    shapesArray.push(rotatedAssembly);\n  }\n\n  return shapesArray;\n}",
+                              "compiledCode": "\"use strict\";\nfunction run(shape, count = 3, angle = 20) {\n    const axis = [0, 0, 1];\n    const center = [0, 0, 0];\n    const center2D = [center[0], center[1]];\n    const anglePerCopy = angle;\n    const shapesArray = [];\n    for (let i = 0; i < count; i++) {\n        const rotationAngle = anglePerCopy * i;\n        const rotatedAssembly = new Assembly(shape).onLeafs((leaf) => {\n            if (leaf.is2D()) {\n                // For 2D shapes, rotating about the plane normal is done entirely\n                // within the plane. Do NOT also pivot the plane or the rotation doubles.\n                leaf.geometry = leaf.geometry.clone().rotate(rotationAngle, center2D);\n            }\n            else {\n                leaf.geometry = leaf.geometry.clone().rotate(rotationAngle, center, axis);\n            }\n            return leaf;\n        });\n        shapesArray.push(rotatedAssembly);\n    }\n    return shapesArray;\n}\n"
+                            }
+                          ],
+                          "allConnectors": [
+                            {
+                              "ap2Name": "shape",
+                              "ap1ID": "id-148168",
+                              "ap2ID": "id-148171"
+                            },
+                            {
+                              "ap2Name": "count",
+                              "ap1ID": "id-148169",
+                              "ap2ID": "id-148171"
+                            },
+                            {
+                              "ap2Name": "angle",
+                              "ap1ID": "id-148170",
+                              "ap2ID": "id-148171"
+                            },
+                            {
+                              "ap2Name": "number or geometry",
+                              "ap1ID": "id-148171",
+                              "ap2ID": "id-148167"
+                            }
+                          ],
+                          "parentRepo": {
+                            "owner": "BarbourSmith",
+                            "repoName": "RotatePattern",
+                            "privateRepo": false,
+                            "dateModified": "2026-09-11T21:25:18Z"
+                          },
+                          "lastReloadedFromGithubAt": 1798565296589,
+                          "unitsKey": "Inches",
+                          "fileTypeVersion": 1
+                        },
+                        {
+                          "atomType": "Rotate",
+                          "x": 0.75,
+                          "y": 0.5,
+                          "uniqueID": "id-148187",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "x-axis degrees",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "y-axis degrees",
+                              "ioValue": 90
+                            },
+                            {
+                              "name": "z-axis degrees",
+                              "ioValue": 0
+                            }
+                          ]
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "Thickness",
+                          "ap1ID": "id-148136",
+                          "ap2ID": "id-148145"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-148145",
+                          "ap2ID": "id-148160"
+                        },
+                        {
+                          "ap2Name": "Shape",
+                          "ap1ID": "id-148160",
+                          "ap2ID": "id-148172"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-148172",
+                          "ap2ID": "id-148187"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-148187",
+                          "ap2ID": "id-148134"
+                        }
+                      ],
+                      "fileTypeVersion": 1
+                    },
+                    {
+                      "atomType": "Molecule",
+                      "x": 0.36,
+                      "y": 0.3,
+                      "uniqueID": "id-148193",
+                      "name": "Outer Layer",
+                      "ioValues": [
+                        {
+                          "name": "Blanks",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ],
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-148195",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1136,
+                          "uniqueID": "id-148197",
+                          "name": "Blanks",
+                          "type": "geometry",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1818,
+                          "uniqueID": "id-148200",
+                          "name": "Geometry",
+                          "type": "geometry",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Rotate",
+                          "x": 0.27,
+                          "y": 0.6,
+                          "uniqueID": "id-148203",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "x-axis degrees",
+                              "ioValue": -55
+                            },
+                            {
+                              "name": "y-axis degrees",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "z-axis degrees",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.45,
+                          "y": 0.6,
+                          "uniqueID": "id-148209",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 1000
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Intersection",
+                          "x": 0.68,
+                          "y": 0.45,
+                          "uniqueID": "id-148215",
+                          "ioValues": [
+                            {
+                              "name": "geometry1",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "geometry2",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-148197",
+                          "ap2ID": "id-148203"
+                        },
+                        {
+                          "ap2Name": "geometry2",
+                          "ap1ID": "id-148200",
+                          "ap2ID": "id-148215"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-148203",
+                          "ap2ID": "id-148209"
+                        },
+                        {
+                          "ap2Name": "geometry1",
+                          "ap1ID": "id-148209",
+                          "ap2ID": "id-148215"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-148215",
+                          "ap2ID": "id-148195"
+                        }
+                      ],
+                      "fileTypeVersion": 1
+                    },
+                    {
+                      "atomType": "Molecule",
+                      "x": 0.36,
+                      "y": 0.7,
+                      "uniqueID": "id-148219",
+                      "name": "Inner Layer",
+                      "ioValues": [
+                        {
+                          "name": "Blanks",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ],
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-148221",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1136,
+                          "uniqueID": "id-148223",
+                          "name": "Blanks",
+                          "type": "geometry",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1818,
+                          "uniqueID": "id-148226",
+                          "name": "Geometry",
+                          "type": "geometry",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Rotate",
+                          "x": 0.27,
+                          "y": 0.6,
+                          "uniqueID": "id-148229",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "x-axis degrees",
+                              "ioValue": -35
+                            },
+                            {
+                              "name": "y-axis degrees",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "z-axis degrees",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.45,
+                          "y": 0.6,
+                          "uniqueID": "id-148235",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 1000
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Intersection",
+                          "x": 0.68,
+                          "y": 0.45,
+                          "uniqueID": "id-148241",
+                          "ioValues": [
+                            {
+                              "name": "geometry1",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "geometry2",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-148223",
+                          "ap2ID": "id-148229"
+                        },
+                        {
+                          "ap2Name": "geometry2",
+                          "ap1ID": "id-148226",
+                          "ap2ID": "id-148241"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-148229",
+                          "ap2ID": "id-148235"
+                        },
+                        {
+                          "ap2Name": "geometry1",
+                          "ap1ID": "id-148235",
+                          "ap2ID": "id-148241"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-148241",
+                          "ap2ID": "id-148221"
+                        }
+                      ],
+                      "fileTypeVersion": 1
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.56,
+                      "y": 0.2,
+                      "uniqueID": "id-148245",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 1371.6
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.56,
+                      "y": 0.4,
+                      "uniqueID": "id-148251",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0,
+                          "currentEquation": "-1371.6-Ply_Thickness"
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.56,
+                      "y": 0.6,
+                      "uniqueID": "id-148257",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0,
+                          "currentEquation": "1371.6-Ply_Thickness"
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.56,
+                      "y": 0.8,
+                      "uniqueID": "id-148263",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": -1371.6
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.78,
+                      "y": 0.5,
+                      "uniqueID": "id-148269",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": true
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape4",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape5",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Tag",
+                      "x": 0.88,
+                      "y": 0.5,
+                      "uniqueID": "id-148283",
+                      "name": "Ring Wood",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ],
+                      "tags": [
+                        "Ring Wood"
+                      ]
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "Geometry",
+                      "ap1ID": "id-148126",
+                      "ap2ID": "id-148193"
+                    },
+                    {
+                      "ap2Name": "Geometry",
+                      "ap1ID": "id-148126",
+                      "ap2ID": "id-148219"
+                    },
+                    {
+                      "ap2Name": "Ply Thickness",
+                      "ap1ID": "id-148129",
+                      "ap2ID": "id-148132"
+                    },
+                    {
+                      "ap2Name": "Blanks",
+                      "ap1ID": "id-148132",
+                      "ap2ID": "id-148193"
+                    },
+                    {
+                      "ap2Name": "Blanks",
+                      "ap1ID": "id-148132",
+                      "ap2ID": "id-148219"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148193",
+                      "ap2ID": "id-148245"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148193",
+                      "ap2ID": "id-148251"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148219",
+                      "ap2ID": "id-148257"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148219",
+                      "ap2ID": "id-148263"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-148245",
+                      "ap2ID": "id-148269"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-148251",
+                      "ap2ID": "id-148269"
+                    },
+                    {
+                      "ap2Name": "Shape3",
+                      "ap1ID": "id-148257",
+                      "ap2ID": "id-148269"
+                    },
+                    {
+                      "ap2Name": "Shape4",
+                      "ap1ID": "id-148263",
+                      "ap2ID": "id-148269"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148269",
+                      "ap2ID": "id-148283"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-148283",
+                      "ap2ID": "id-148124"
+                    }
+                  ],
+                  "fileTypeVersion": 1
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.25,
+                  "y": 0.47,
+                  "uniqueID": "id-148286",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": -55
+                    }
                   ]
                 },
                 {
@@ -7036,6 +7918,11 @@
                   "ap2Name": "geometry2",
                   "ap1ID": 1739774127060,
                   "ap2ID": 1739774163691
+                },
+                {
+                  "ap2Name": "Geometry",
+                  "ap1ID": 1739774127060,
+                  "ap2ID": "id-148122"
                 },
                 {
                   "ap2Name": "geometry1",
@@ -7138,11 +8025,6 @@
                   "ap2ID": "aef3fcff-7b51-457f-bbff-3d6a853e2a23"
                 },
                 {
-                  "ap2Name": "geometry",
-                  "ap1ID": "4c815208-1bec-4ea8-85cd-ee13cef9c217",
-                  "ap2ID": "id-34977"
-                },
-                {
                   "ap2Name": "X",
                   "ap1ID": "51095c2b-ed60-4533-9f38-a3b53b4cb068",
                   "ap2ID": "67553a88-3ecf-47c7-9c5e-cf85f19b9755"
@@ -7155,7 +8037,7 @@
                 {
                   "ap2Name": "geometry",
                   "ap1ID": "63a309af-b4b9-455c-bfd2-28b71c53145e",
-                  "ap2ID": "d2b9ddf1-10f2-4e19-bce8-1e043d5e4c07"
+                  "ap2ID": "id-148286"
                 },
                 {
                   "ap2Name": "xDist",
@@ -7203,19 +8085,9 @@
                   "ap2ID": "abb905d0-7cbd-49dd-a87c-57d2ad2547af"
                 },
                 {
-                  "ap2Name": "Shape 14",
-                  "ap1ID": "c0a048f0-1202-4809-9c12-4a0d7263fb1e",
-                  "ap2ID": 1739774145131
-                },
-                {
                   "ap2Name": "geometry",
                   "ap1ID": "d2b9ddf1-10f2-4e19-bce8-1e043d5e4c07",
                   "ap2ID": "f683e790-1410-404f-a46b-25ba9749615b"
-                },
-                {
-                  "ap2Name": "Shape 15",
-                  "ap1ID": "e4ce1677-43a7-4b4d-9500-a98b852f9817",
-                  "ap2ID": 1739774145131
                 },
                 {
                   "ap2Name": "geometry",
@@ -7224,13 +8096,18 @@
                 },
                 {
                   "ap2Name": "geometry",
-                  "ap1ID": "id-34977",
-                  "ap2ID": "c0a048f0-1202-4809-9c12-4a0d7263fb1e"
+                  "ap1ID": "id-148122",
+                  "ap2ID": "id-34977"
                 },
                 {
                   "ap2Name": "geometry",
+                  "ap1ID": "id-148286",
+                  "ap2ID": "d2b9ddf1-10f2-4e19-bce8-1e043d5e4c07"
+                },
+                {
+                  "ap2Name": "Shape 14",
                   "ap1ID": "id-34977",
-                  "ap2ID": "e4ce1677-43a7-4b4d-9500-a98b852f9817"
+                  "ap2ID": 1739774145131
                 }
               ],
               "fileTypeVersion": 1
@@ -7283,6 +8160,10 @@
                     {
                       "name": "Wood Thickness",
                       "ioValue": 12
+                    },
+                    {
+                      "name": "Input Geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
                     }
                   ],
                   "topLevel": false,
@@ -7313,7 +8194,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": -1250.46
+                          "ioValue": -1249.6
                         },
                         {
                           "name": "yDist",
@@ -7337,7 +8218,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 1250.46
+                          "ioValue": 1249.6
                         },
                         {
                           "name": "yDist",
@@ -7389,7 +8270,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": -884.4
+                          "ioValue": -876.4
                         },
                         {
                           "name": "zDist",
@@ -7625,6 +8506,14 @@
                         {
                           "name": "Shape 9",
                           "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape10",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape11",
+                          "ioValue": "__GEOMETRY_INPUT__"
                         }
                       ],
                       "unionType": "Fusion"
@@ -7675,7 +8564,7 @@
                       "y": 0.1818,
                       "uniqueID": "eae7a8b0-2e47-4180-9982-a7832fa42435",
                       "name": "Input Geometry",
-                      "type": "number",
+                      "type": "geometry",
                       "options": []
                     },
                     {
@@ -7683,14 +8572,14 @@
                       "x": 0.3,
                       "y": 0.2,
                       "uniqueID": "f07340c4-bf53-484a-af3e-0aa73df5df32",
-                      "name": "1209.0+(2*T)+17.46",
+                      "name": "1209.0+(2*T)+16.6",
                       "ioValues": [
                         {
                           "name": "T",
                           "ioValue": 12
                         }
                       ],
-                      "currentEquation": "1209.0+(2*T)+17.46"
+                      "currentEquation": "1209.0+(2*T)+16.6"
                     },
                     {
                       "atomType": "Equation",
@@ -7701,10 +8590,60 @@
                       "ioValues": [
                         {
                           "name": "X",
-                          "ioValue": 1250.46
+                          "ioValue": 1249.6
                         }
                       ],
                       "currentEquation": "-1*X"
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.3,
+                      "y": 0.05,
+                      "uniqueID": "id-148452",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0,
+                          "currentEquation": "(9*12*25.4)/2-Wood_Thickness"
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.4,
+                      "y": 0.05,
+                      "uniqueID": "id-148458",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0,
+                          "currentEquation": "Wood_Thickness-(9*12*25.4)/2"
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
                     }
                   ],
                   "allConnectors": [
@@ -7845,6 +8784,16 @@
                     },
                     {
                       "ap2Name": "geometry",
+                      "ap1ID": "bf182a59-adcd-426c-bb6a-2bb5dd9371dc",
+                      "ap2ID": "id-148452"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "bf182a59-adcd-426c-bb6a-2bb5dd9371dc",
+                      "ap2ID": "id-148458"
+                    },
+                    {
+                      "ap2Name": "geometry",
                       "ap1ID": "df6d2df9-64cc-4561-a8bf-0b54f079df40",
                       "ap2ID": "9c2e236c-a8f1-4aaf-8f32-58724fafb12e"
                     },
@@ -7867,6 +8816,16 @@
                       "ap2Name": "xDist",
                       "ap1ID": "fbf488c4-1862-47ac-8c95-f1ea4bc949e5",
                       "ap2ID": "1a3fb868-2f6c-495c-8b7c-e3f2872f977a"
+                    },
+                    {
+                      "ap2Name": "Shape10",
+                      "ap1ID": "id-148452",
+                      "ap2ID": "aa8452b0-f5e7-4413-85ad-20f89cbf15d9"
+                    },
+                    {
+                      "ap2Name": "Shape11",
+                      "ap1ID": "id-148458",
+                      "ap2ID": "aa8452b0-f5e7-4413-85ad-20f89cbf15d9"
                     }
                   ],
                   "fileTypeVersion": 1
@@ -8021,7 +8980,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 400
+                      "ioValue": 0
                     },
                     {
                       "name": "yDist",
@@ -8140,7 +9099,7 @@
                         },
                         {
                           "name": "y length",
-                          "ioValue": 60
+                          "ioValue": 42
                         }
                       ]
                     },
@@ -8860,6 +9819,427 @@
                   "name": "Wood Thickness",
                   "type": "number",
                   "options": []
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.1,
+                  "y": 0.35,
+                  "uniqueID": "id-148372",
+                  "name": "Runner Layer",
+                  "ioValues": [
+                    {
+                      "name": "Wood Thickness",
+                      "ioValue": 12
+                    }
+                  ],
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-148374",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1136,
+                      "uniqueID": "id-148376",
+                      "name": "Wood Thickness",
+                      "type": "number",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Rectangle",
+                      "x": 0.2,
+                      "y": 0.25,
+                      "uniqueID": "id-148379",
+                      "ioValues": [
+                        {
+                          "name": "x length",
+                          "ioValue": 2138.4
+                        },
+                        {
+                          "name": "y length",
+                          "ioValue": 500
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Extrude",
+                      "x": 0.35,
+                      "y": 0.25,
+                      "uniqueID": "id-148383",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "height",
+                          "ioValue": 12
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.5,
+                      "y": 0.25,
+                      "uniqueID": "id-148387",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 302.4
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Rectangle",
+                      "x": 0.2,
+                      "y": 0.75,
+                      "uniqueID": "id-148393",
+                      "ioValues": [
+                        {
+                          "name": "x length",
+                          "ioValue": 604.8
+                        },
+                        {
+                          "name": "y length",
+                          "ioValue": 500
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Extrude",
+                      "x": 0.35,
+                      "y": 0.75,
+                      "uniqueID": "id-148397",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "height",
+                          "ioValue": 12
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.5,
+                      "y": 0.75,
+                      "uniqueID": "id-148401",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": -1069.2
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.68,
+                      "y": 0.5,
+                      "uniqueID": "id-148407",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": true
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Tag",
+                      "x": 0.83,
+                      "y": 0.5,
+                      "uniqueID": "id-148413",
+                      "name": "Horizontal",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ],
+                      "tags": [
+                        "Horizontal"
+                      ]
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "height",
+                      "ap1ID": "id-148376",
+                      "ap2ID": "id-148383"
+                    },
+                    {
+                      "ap2Name": "height",
+                      "ap1ID": "id-148376",
+                      "ap2ID": "id-148397"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148379",
+                      "ap2ID": "id-148383"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148383",
+                      "ap2ID": "id-148387"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-148387",
+                      "ap2ID": "id-148407"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148393",
+                      "ap2ID": "id-148397"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148397",
+                      "ap2ID": "id-148401"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-148401",
+                      "ap2ID": "id-148407"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148407",
+                      "ap2ID": "id-148413"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-148413",
+                      "ap2ID": "id-148374"
+                    }
+                  ],
+                  "fileTypeVersion": 1
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.15,
+                  "y": 0.48,
+                  "uniqueID": "id-148416",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 180
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.3,
+                  "y": 0.93,
+                  "uniqueID": "id-148422",
+                  "name": "Slot Clearance",
+                  "ioValues": [
+                    {
+                      "name": "Wood Thickness",
+                      "ioValue": 12
+                    }
+                  ],
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-148424",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1136,
+                      "uniqueID": "id-148426",
+                      "name": "Wood Thickness",
+                      "type": "number",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Rectangle",
+                      "x": 0.2,
+                      "y": 0.5,
+                      "uniqueID": "id-148429",
+                      "ioValues": [
+                        {
+                          "name": "x length",
+                          "ioValue": 2743.2
+                        },
+                        {
+                          "name": "y length",
+                          "ioValue": 100
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Extrude",
+                      "x": 0.38,
+                      "y": 0.5,
+                      "uniqueID": "id-148433",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "height",
+                          "ioValue": 10,
+                          "currentEquation": "2*Wood_Thickness"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.55,
+                      "y": 0.5,
+                      "uniqueID": "id-148437",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": -70
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0,
+                          "currentEquation": "-Wood_Thickness"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "KeepOut",
+                      "x": 0.75,
+                      "y": 0.5,
+                      "uniqueID": "id-148443",
+                      "name": "Keep Out",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148429",
+                      "ap2ID": "id-148433"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148433",
+                      "ap2ID": "id-148437"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-148437",
+                      "ap2ID": "id-148443"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-148443",
+                      "ap2ID": "id-148424"
+                    }
+                  ],
+                  "fileTypeVersion": 1
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.42,
+                  "y": 0.85,
+                  "uniqueID": "id-148446",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": true
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
                 }
               ],
               "allConnectors": [
@@ -8904,9 +10284,9 @@
                   "ap2ID": "0bdefb7c-feab-4f6c-b917-7caac4ca6f91"
                 },
                 {
-                  "ap2Name": "Input Geometry",
+                  "ap2Name": "Shape2",
                   "ap1ID": "0bdefb7c-feab-4f6c-b917-7caac4ca6f91",
-                  "ap2ID": "03cec89d-33bc-4a0d-92a1-f606c13d25cc"
+                  "ap2ID": "id-148446"
                 },
                 {
                   "ap2Name": "geometry",
@@ -8949,16 +10329,6 @@
                   "ap2ID": "0bdefb7c-feab-4f6c-b917-7caac4ca6f91"
                 },
                 {
-                  "ap2Name": "Shape 2",
-                  "ap1ID": "b4672346-46a5-4886-926a-f6c714b5ea23",
-                  "ap2ID": "08b1fe2b-d09f-41fb-81b4-60581269a70d"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "b4672346-46a5-4886-926a-f6c714b5ea23",
-                  "ap2ID": "565cdc93-d9b5-4588-917e-12bc15d40c08"
-                },
-                {
                   "ap2Name": "Shape 8",
                   "ap1ID": "bb1dbc18-79cc-491e-9cbf-9011d97355c6",
                   "ap2ID": "0da6c66c-2183-4594-aa3e-a8ecb26cd84a"
@@ -8992,6 +10362,41 @@
                   "ap2Name": "Wood Thickness",
                   "ap1ID": "f6e81609-66a3-4787-9222-bdc9ab38dab6",
                   "ap2ID": "69747d6d-a613-4449-b101-ba67f67040ef"
+                },
+                {
+                  "ap2Name": "Wood Thickness",
+                  "ap1ID": "f6e81609-66a3-4787-9222-bdc9ab38dab6",
+                  "ap2ID": "id-148372"
+                },
+                {
+                  "ap2Name": "Wood Thickness",
+                  "ap1ID": "f6e81609-66a3-4787-9222-bdc9ab38dab6",
+                  "ap2ID": "id-148422"
+                },
+                {
+                  "ap2Name": "Shape 2",
+                  "ap1ID": "id-148372",
+                  "ap2ID": "08b1fe2b-d09f-41fb-81b4-60581269a70d"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-148372",
+                  "ap2ID": "id-148416"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-148416",
+                  "ap2ID": "565cdc93-d9b5-4588-917e-12bc15d40c08"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-148422",
+                  "ap2ID": "id-148446"
+                },
+                {
+                  "ap2Name": "Input Geometry",
+                  "ap1ID": "id-148446",
+                  "ap2ID": "03cec89d-33bc-4a0d-92a1-f606c13d25cc"
                 }
               ],
               "fileTypeVersion": 1
@@ -32709,8 +34114,7 @@
           "ioValues": [
             {
               "name": "Seat Height",
-              "ioValue": 280,
-              "currentEquation": "280"
+              "ioValue": 280
             },
             {
               "name": "Rim Height",
@@ -32799,8 +34203,7 @@
                 },
                 {
                   "name": "Center Gap",
-                  "ioValue": 10,
-                  "currentEquation": "10"
+                  "ioValue": 10
                 },
                 {
                   "name": "Slot Travel",
@@ -34630,8 +36033,7 @@
                               "ioValues": [
                                 {
                                   "name": "number of sides",
-                                  "ioValue": 6,
-                                  "currentEquation": "6"
+                                  "ioValue": 6
                                 },
                                 {
                                   "name": "diameter",
@@ -36085,6 +37487,1165 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-135470",
               "ap2ID": "id-135465"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.03,
+          "y": 0.02,
+          "uniqueID": "id-147893",
+          "name": "Corrugated Outline",
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-147895",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.3,
+              "y": 0.35,
+              "uniqueID": "id-147897",
+              "name": "Round Top",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-147899",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Code",
+                  "x": 0.12,
+                  "y": 0.3,
+                  "uniqueID": "id-147909",
+                  "ioValues": [
+                    {
+                      "name": "waves",
+                      "ioValue": 75
+                    },
+                    {
+                      "name": "pitch",
+                      "ioValue": 76
+                    },
+                    {
+                      "name": "waveHeight",
+                      "ioValue": 16.2
+                    },
+                    {
+                      "name": "flankAngle",
+                      "ioValue": 32.3
+                    }
+                  ],
+                  "interpreterVersion": 1,
+                  "code": "/**\n * Outline of a circle with corrugations running around it: the edge of the sauna's ribs\n * as cut in September 2025 (project Sauna-Envlope), and of the metal roofing on them.\n * There each half wave is a spline that crosses the circle at 35 degrees. Here it is a\n * straight flank, an arc and a straight flank, which stay within 0.15 mm of that spline\n * and display with far fewer triangles.\n * From the +X axis, going counterclockwise, the first half wave bulges outward.\n */\nfunction run(\n  waves: number = 75, // whole waves around the circle\n  pitch: number = 76, // length of one wave, measured along the circle (mm)\n  waveHeight: number = 16.2, // crest to valley (mm)\n  flankAngle: number = 32.3, // slope of the straight flanks (degrees)\n): Assembly {\n  const n = Math.round(waves) * 2; // half waves\n  const radius = (Math.round(waves) * pitch) / (2 * Math.PI);\n  const step = (2 * Math.PI) / n;\n  const flank = (flankAngle * Math.PI) / 180;\n  const halfChord = radius * Math.sin(step / 2);\n\n  // Point k lies on the circle between two half waves; a flank passes through it\n  const crossing = (k: number) => {\n    const a = k * step;\n    const direction = a + Math.PI / 2 + (k % 2 === 0 ? -flank : flank);\n    return {\n      p: [radius * Math.cos(a), radius * Math.sin(a)],\n      d: [Math.cos(direction), Math.sin(direction)],\n    };\n  };\n\n  // The arc of half wave k: outward for even k, inward for odd k\n  const arc = (k: number) => {\n    const side = k % 2 === 0 ? 1 : -1;\n    const from = crossing(k);\n    const to = crossing(k + 1);\n    const slope = flank + (side * step) / 2; // flank against the chord\n    const height = waveHeight / 2 + side * radius * (1 - Math.cos(step / 2)); // above the chord\n    const r = (halfChord * Math.tan(slope) - height) / (1 / Math.cos(slope) - 1);\n    const straight = halfChord / Math.cos(slope) - r * Math.tan(slope);\n    const middle = (k + 0.5) * step;\n    const top = radius * Math.cos(step / 2) + side * height;\n    return {\n      start: [from.p[0] + from.d[0] * straight, from.p[1] + from.d[1] * straight],\n      top: [top * Math.cos(middle), top * Math.sin(middle)],\n      end: [to.p[0] - to.d[0] * straight, to.p[1] - to.d[1] * straight],\n    };\n  };\n\n  const first = arc(0);\n  let pen = replicad.draw(first.start).threePointsArcTo(first.end, first.top);\n  for (let k = 1; k < n; k++) {\n    const a = arc(k);\n    pen = pen.lineTo(a.start).threePointsArcTo(a.end, a.top);\n  }\n  return new Assembly({ geometry: pen.close() });\n}\n",
+                  "compiledCode": "\"use strict\";\n/**\n * Outline of a circle with corrugations running around it: the edge of the sauna's ribs\n * as cut in September 2025 (project Sauna-Envlope), and of the metal roofing on them.\n * There each half wave is a spline that crosses the circle at 35 degrees. Here it is a\n * straight flank, an arc and a straight flank, which stay within 0.15 mm of that spline\n * and display with far fewer triangles.\n * From the +X axis, going counterclockwise, the first half wave bulges outward.\n */\nfunction run(waves = 75, // whole waves around the circle\npitch = 76, // length of one wave, measured along the circle (mm)\nwaveHeight = 16.2, // crest to valley (mm)\nflankAngle = 32.3) {\n    const n = Math.round(waves) * 2; // half waves\n    const radius = (Math.round(waves) * pitch) / (2 * Math.PI);\n    const step = (2 * Math.PI) / n;\n    const flank = (flankAngle * Math.PI) / 180;\n    const halfChord = radius * Math.sin(step / 2);\n    // Point k lies on the circle between two half waves; a flank passes through it\n    const crossing = (k) => {\n        const a = k * step;\n        const direction = a + Math.PI / 2 + (k % 2 === 0 ? -flank : flank);\n        return {\n            p: [radius * Math.cos(a), radius * Math.sin(a)],\n            d: [Math.cos(direction), Math.sin(direction)],\n        };\n    };\n    // The arc of half wave k: outward for even k, inward for odd k\n    const arc = (k) => {\n        const side = k % 2 === 0 ? 1 : -1;\n        const from = crossing(k);\n        const to = crossing(k + 1);\n        const slope = flank + (side * step) / 2; // flank against the chord\n        const height = waveHeight / 2 + side * radius * (1 - Math.cos(step / 2)); // above the chord\n        const r = (halfChord * Math.tan(slope) - height) / (1 / Math.cos(slope) - 1);\n        const straight = halfChord / Math.cos(slope) - r * Math.tan(slope);\n        const middle = (k + 0.5) * step;\n        const top = radius * Math.cos(step / 2) + side * height;\n        return {\n            start: [from.p[0] + from.d[0] * straight, from.p[1] + from.d[1] * straight],\n            top: [top * Math.cos(middle), top * Math.sin(middle)],\n            end: [to.p[0] - to.d[0] * straight, to.p[1] - to.d[1] * straight],\n        };\n    };\n    const first = arc(0);\n    let pen = replicad.draw(first.start).threePointsArcTo(first.end, first.top);\n    for (let k = 1; k < n; k++) {\n        const a = arc(k);\n        pen = pen.lineTo(a.start).threePointsArcTo(a.end, a.top);\n    }\n    return new Assembly({ geometry: pen.close() });\n}\n"
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.32,
+                  "y": 0.3,
+                  "uniqueID": "id-147918",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": -90
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.5,
+                  "y": 0.3,
+                  "uniqueID": "id-147924",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 1000
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.32,
+                  "y": 0.7,
+                  "uniqueID": "id-147930",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 1600
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 800
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.5,
+                  "y": 0.7,
+                  "uniqueID": "id-147934",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 400
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Fusion",
+                  "x": 0.72,
+                  "y": 0.5,
+                  "uniqueID": "id-147940",
+                  "ioValues": [
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "unionType": "Fusion"
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-147909",
+                  "ap2ID": "id-147918"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-147918",
+                  "ap2ID": "id-147924"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-147924",
+                  "ap2ID": "id-147940"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-147930",
+                  "ap2ID": "id-147934"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-147934",
+                  "ap2ID": "id-147940"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-147940",
+                  "ap2ID": "id-147899"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.3,
+              "y": 0.65,
+              "uniqueID": "id-147901",
+              "name": "Flared Sides",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-147903",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Code",
+                  "x": 0.12,
+                  "y": 0.5,
+                  "uniqueID": "id-147945",
+                  "ioValues": [
+                    {
+                      "name": "waves",
+                      "ioValue": 92
+                    },
+                    {
+                      "name": "pitch",
+                      "ioValue": 76
+                    },
+                    {
+                      "name": "waveHeight",
+                      "ioValue": 16.2
+                    },
+                    {
+                      "name": "flankAngle",
+                      "ioValue": 32.3
+                    }
+                  ],
+                  "interpreterVersion": 1,
+                  "code": "/**\n * Outline of a circle with corrugations running around it: the edge of the sauna's ribs\n * as cut in September 2025 (project Sauna-Envlope), and of the metal roofing on them.\n * There each half wave is a spline that crosses the circle at 35 degrees. Here it is a\n * straight flank, an arc and a straight flank, which stay within 0.15 mm of that spline\n * and display with far fewer triangles.\n * From the +X axis, going counterclockwise, the first half wave bulges outward.\n */\nfunction run(\n  waves: number = 92, // whole waves around the circle\n  pitch: number = 76, // length of one wave, measured along the circle (mm)\n  waveHeight: number = 16.2, // crest to valley (mm)\n  flankAngle: number = 32.3, // slope of the straight flanks (degrees)\n): Assembly {\n  const n = Math.round(waves) * 2; // half waves\n  const radius = (Math.round(waves) * pitch) / (2 * Math.PI);\n  const step = (2 * Math.PI) / n;\n  const flank = (flankAngle * Math.PI) / 180;\n  const halfChord = radius * Math.sin(step / 2);\n\n  // Point k lies on the circle between two half waves; a flank passes through it\n  const crossing = (k: number) => {\n    const a = k * step;\n    const direction = a + Math.PI / 2 + (k % 2 === 0 ? -flank : flank);\n    return {\n      p: [radius * Math.cos(a), radius * Math.sin(a)],\n      d: [Math.cos(direction), Math.sin(direction)],\n    };\n  };\n\n  // The arc of half wave k: outward for even k, inward for odd k\n  const arc = (k: number) => {\n    const side = k % 2 === 0 ? 1 : -1;\n    const from = crossing(k);\n    const to = crossing(k + 1);\n    const slope = flank + (side * step) / 2; // flank against the chord\n    const height = waveHeight / 2 + side * radius * (1 - Math.cos(step / 2)); // above the chord\n    const r = (halfChord * Math.tan(slope) - height) / (1 / Math.cos(slope) - 1);\n    const straight = halfChord / Math.cos(slope) - r * Math.tan(slope);\n    const middle = (k + 0.5) * step;\n    const top = radius * Math.cos(step / 2) + side * height;\n    return {\n      start: [from.p[0] + from.d[0] * straight, from.p[1] + from.d[1] * straight],\n      top: [top * Math.cos(middle), top * Math.sin(middle)],\n      end: [to.p[0] - to.d[0] * straight, to.p[1] - to.d[1] * straight],\n    };\n  };\n\n  const first = arc(0);\n  let pen = replicad.draw(first.start).threePointsArcTo(first.end, first.top);\n  for (let k = 1; k < n; k++) {\n    const a = arc(k);\n    pen = pen.lineTo(a.start).threePointsArcTo(a.end, a.top);\n  }\n  return new Assembly({ geometry: pen.close() });\n}\n",
+                  "compiledCode": "\"use strict\";\n/**\n * Outline of a circle with corrugations running around it: the edge of the sauna's ribs\n * as cut in September 2025 (project Sauna-Envlope), and of the metal roofing on them.\n * There each half wave is a spline that crosses the circle at 35 degrees. Here it is a\n * straight flank, an arc and a straight flank, which stay within 0.15 mm of that spline\n * and display with far fewer triangles.\n * From the +X axis, going counterclockwise, the first half wave bulges outward.\n */\nfunction run(waves = 92, // whole waves around the circle\npitch = 76, // length of one wave, measured along the circle (mm)\nwaveHeight = 16.2, // crest to valley (mm)\nflankAngle = 32.3) {\n    const n = Math.round(waves) * 2; // half waves\n    const radius = (Math.round(waves) * pitch) / (2 * Math.PI);\n    const step = (2 * Math.PI) / n;\n    const flank = (flankAngle * Math.PI) / 180;\n    const halfChord = radius * Math.sin(step / 2);\n    // Point k lies on the circle between two half waves; a flank passes through it\n    const crossing = (k) => {\n        const a = k * step;\n        const direction = a + Math.PI / 2 + (k % 2 === 0 ? -flank : flank);\n        return {\n            p: [radius * Math.cos(a), radius * Math.sin(a)],\n            d: [Math.cos(direction), Math.sin(direction)],\n        };\n    };\n    // The arc of half wave k: outward for even k, inward for odd k\n    const arc = (k) => {\n        const side = k % 2 === 0 ? 1 : -1;\n        const from = crossing(k);\n        const to = crossing(k + 1);\n        const slope = flank + (side * step) / 2; // flank against the chord\n        const height = waveHeight / 2 + side * radius * (1 - Math.cos(step / 2)); // above the chord\n        const r = (halfChord * Math.tan(slope) - height) / (1 / Math.cos(slope) - 1);\n        const straight = halfChord / Math.cos(slope) - r * Math.tan(slope);\n        const middle = (k + 0.5) * step;\n        const top = radius * Math.cos(step / 2) + side * height;\n        return {\n            start: [from.p[0] + from.d[0] * straight, from.p[1] + from.d[1] * straight],\n            top: [top * Math.cos(middle), top * Math.sin(middle)],\n            end: [to.p[0] - to.d[0] * straight, to.p[1] - to.d[1] * straight],\n        };\n    };\n    const first = arc(0);\n    let pen = replicad.draw(first.start).threePointsArcTo(first.end, first.top);\n    for (let k = 1; k < n; k++) {\n        const a = arc(k);\n        pen = pen.lineTo(a.start).threePointsArcTo(a.end, a.top);\n    }\n    return new Assembly({ geometry: pen.close() });\n}\n"
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.32,
+                  "y": 0.3,
+                  "uniqueID": "id-147954",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": -0.2
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.5,
+                  "y": 0.3,
+                  "uniqueID": "id-147960",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 1709.6
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": -65.4
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.32,
+                  "y": 0.7,
+                  "uniqueID": "id-147966",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 0.2
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.5,
+                  "y": 0.7,
+                  "uniqueID": "id-147972",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -1709.6
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": -65.4
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Fusion",
+                  "x": 0.72,
+                  "y": 0.5,
+                  "uniqueID": "id-147978",
+                  "ioValues": [
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "unionType": "Fusion"
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-147945",
+                  "ap2ID": "id-147954"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-147945",
+                  "ap2ID": "id-147966"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-147954",
+                  "ap2ID": "id-147960"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-147960",
+                  "ap2ID": "id-147978"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-147966",
+                  "ap2ID": "id-147972"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-147972",
+                  "ap2ID": "id-147978"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-147978",
+                  "ap2ID": "id-147903"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Difference",
+              "x": 0.65,
+              "y": 0.5,
+              "uniqueID": "id-147905",
+              "ioValues": [
+                {
+                  "name": "retain",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "remove",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "retain",
+              "ap1ID": "id-147897",
+              "ap2ID": "id-147905"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-147901",
+              "ap2ID": "id-147905"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-147905",
+              "ap2ID": "id-147895"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.1,
+          "y": 0.3,
+          "uniqueID": "id-147993",
+          "name": "As-Built Envelope",
+          "ioValues": [
+            {
+              "name": "Outline",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-147995",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0187,
+              "y": 0.1136,
+              "uniqueID": "id-147997",
+              "name": "Outline",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.35,
+              "y": 0.3,
+              "uniqueID": "id-148000",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 2438.4
+                }
+              ]
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.35,
+              "y": 0.7,
+              "uniqueID": "id-148004",
+              "name": "Inside Space",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-148006",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Circle",
+                  "x": 0.08,
+                  "y": 0.3,
+                  "uniqueID": "id-148012",
+                  "ioValues": [
+                    {
+                      "name": "diameter",
+                      "ioValue": 1708.8
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.22,
+                  "y": 0.3,
+                  "uniqueID": "id-148015",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 1000
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.08,
+                  "y": 0.7,
+                  "uniqueID": "id-148021",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 1099.2
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 1099.2
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.22,
+                  "y": 0.7,
+                  "uniqueID": "id-148025",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 549.6
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Fusion",
+                  "x": 0.4,
+                  "y": 0.5,
+                  "uniqueID": "id-148031",
+                  "ioValues": [
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "unionType": "Fusion"
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.6,
+                  "y": 0.5,
+                  "uniqueID": "id-148036",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 2318.4
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.78,
+                  "y": 0.5,
+                  "uniqueID": "id-148040",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 60
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-148012",
+                  "ap2ID": "id-148015"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-148015",
+                  "ap2ID": "id-148031"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-148021",
+                  "ap2ID": "id-148025"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-148025",
+                  "ap2ID": "id-148031"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-148031",
+                  "ap2ID": "id-148036"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-148036",
+                  "ap2ID": "id-148040"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-148040",
+                  "ap2ID": "id-148006"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Difference",
+              "x": 0.65,
+              "y": 0.5,
+              "uniqueID": "id-148008",
+              "ioValues": [
+                {
+                  "name": "retain",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "remove",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-147997",
+              "ap2ID": "id-148000"
+            },
+            {
+              "ap2Name": "retain",
+              "ap1ID": "id-148000",
+              "ap2ID": "id-148008"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-148004",
+              "ap2ID": "id-148008"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-148008",
+              "ap2ID": "id-147995"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.55,
+          "y": 0.02,
+          "uniqueID": "id-148047",
+          "name": "Corrugated Roofing",
+          "ioValues": [
+            {
+              "name": "Outline",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-148049",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0187,
+              "y": 0.1136,
+              "uniqueID": "id-148051",
+              "name": "Outline",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.18,
+              "y": 0.5,
+              "uniqueID": "id-148054",
+              "name": "Sheet Section",
+              "ioValues": [
+                {
+                  "name": "Outline",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-148056",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0187,
+                  "y": 0.1136,
+                  "uniqueID": "id-148058",
+                  "name": "Outline",
+                  "type": "geometry",
+                  "options": []
+                },
+                {
+                  "atomType": "GitHubMolecule",
+                  "x": 0.25,
+                  "y": 0.25,
+                  "uniqueID": "id-148066",
+                  "name": "Offset_2D",
+                  "ioValues": [
+                    {
+                      "name": "2D_Shape",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Offset",
+                      "ioValue": 1
+                    }
+                  ],
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 1,
+                      "y": 0.5,
+                      "uniqueID": "id-148062",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1136,
+                      "uniqueID": "id-148063",
+                      "name": "2D_Shape",
+                      "type": "geometry",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1818,
+                      "uniqueID": "id-148064",
+                      "name": "Offset",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Code",
+                      "x": 0.5,
+                      "y": 0.4,
+                      "uniqueID": "id-148065",
+                      "ioValues": [
+                        {
+                          "name": "shape",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "distance",
+                          "ioValue": 1
+                        }
+                      ],
+                      "interpreterVersion": 1,
+                      "code": "function run(shape: Assembly, distance: number = 1): Assembly {\n  const total = shape.leafCount();\n  let done = 0;\n  progress(`offsetting ${total} parts`);\n  return shape.onLeafs((leaf) => {\n    progress(`offsetting part ${done + 1}/${total}`);\n    leaf.geometry = leaf.geometry.offset(distance);\n    done++;\n    return leaf;\n  }) as Assembly;\n}",
+                      "compiledCode": "\"use strict\";\nfunction run(shape, distance = 1) {\n    const total = shape.leafCount();\n    let done = 0;\n    progress(`offsetting ${total} parts`);\n    return shape.onLeafs((leaf) => {\n        progress(`offsetting part ${done + 1}/${total}`);\n        leaf.geometry = leaf.geometry.offset(distance);\n        done++;\n        return leaf;\n    });\n}\n"
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "shape",
+                      "ap1ID": "id-148063",
+                      "ap2ID": "id-148065"
+                    },
+                    {
+                      "ap2Name": "distance",
+                      "ap1ID": "id-148064",
+                      "ap2ID": "id-148065"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-148065",
+                      "ap2ID": "id-148062"
+                    }
+                  ],
+                  "parentRepo": {
+                    "owner": "BarbourSmith",
+                    "repoName": "Offset_2D",
+                    "privateRepo": false,
+                    "dateModified": "739888"
+                  },
+                  "lastReloadedFromGithubAt": 1798565269820,
+                  "unitsKey": "MM",
+                  "fileTypeVersion": 1,
+                  "scaleToProjectUnits": true
+                },
+                {
+                  "atomType": "Difference",
+                  "x": 0.45,
+                  "y": 0.4,
+                  "uniqueID": "id-148078",
+                  "ioValues": [
+                    {
+                      "name": "retain",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "remove",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.25,
+                  "y": 0.75,
+                  "uniqueID": "id-148082",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 4000
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 100
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.45,
+                  "y": 0.75,
+                  "uniqueID": "id-148086",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": -50
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Difference",
+                  "x": 0.7,
+                  "y": 0.5,
+                  "uniqueID": "id-148092",
+                  "ioValues": [
+                    {
+                      "name": "retain",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "remove",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "2D_Shape",
+                  "ap1ID": "id-148058",
+                  "ap2ID": "id-148066"
+                },
+                {
+                  "ap2Name": "remove",
+                  "ap1ID": "id-148058",
+                  "ap2ID": "id-148078"
+                },
+                {
+                  "ap2Name": "retain",
+                  "ap1ID": "id-148066",
+                  "ap2ID": "id-148078"
+                },
+                {
+                  "ap2Name": "retain",
+                  "ap1ID": "id-148078",
+                  "ap2ID": "id-148092"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-148082",
+                  "ap2ID": "id-148086"
+                },
+                {
+                  "ap2Name": "remove",
+                  "ap1ID": "id-148086",
+                  "ap2ID": "id-148092"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-148092",
+                  "ap2ID": "id-148056"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.32,
+              "y": 0.5,
+              "uniqueID": "id-148096",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 2743.2
+                }
+              ]
+            },
+            {
+              "atomType": "Rotate",
+              "x": 0.45,
+              "y": 0.5,
+              "uniqueID": "id-148100",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "x-axis degrees",
+                  "ioValue": 90
+                },
+                {
+                  "name": "y-axis degrees",
+                  "ioValue": 0
+                },
+                {
+                  "name": "z-axis degrees",
+                  "ioValue": 90
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.58,
+              "y": 0.5,
+              "uniqueID": "id-148106",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": -1371.6
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 0
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 0
+                }
+              ]
+            },
+            {
+              "atomType": "Color",
+              "x": 0.7,
+              "y": 0.5,
+              "uniqueID": "id-148112",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "selectedColor": "Black",
+              "material": "metal"
+            },
+            {
+              "atomType": "Add-BOM-Tag",
+              "x": 0.83,
+              "y": 0.5,
+              "uniqueID": "id-148115",
+              "name": "Add BOM Tag",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Item Name",
+                  "ioValue": "Corrugated metal roofing, dark grey, 76 mm (3 in) waves, 9 ft lengths to wrap the sauna",
+                  "currentEquation": "Corrugated metal roofing, dark grey, 76 mm (3 in) waves, 9 ft lengths to wrap the sauna"
+                },
+                {
+                  "name": "Number Needed",
+                  "ioValue": 1
+                },
+                {
+                  "name": "Cost (USD)",
+                  "ioValue": 0
+                },
+                {
+                  "name": "Source Link",
+                  "ioValue": ""
+                }
+              ],
+              "BOMitem": {
+                "BOMitemName": "Corrugated metal roofing, dark grey, 76 mm (3 in) waves, 9 ft lengths to wrap the sauna",
+                "numberNeeded": 1,
+                "costUSD": 0,
+                "source": ""
+              }
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "Outline",
+              "ap1ID": "id-148051",
+              "ap2ID": "id-148054"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-148054",
+              "ap2ID": "id-148096"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-148096",
+              "ap2ID": "id-148100"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-148100",
+              "ap2ID": "id-148106"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-148106",
+              "ap2ID": "id-148112"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-148112",
+              "ap2ID": "id-148115"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-148115",
+              "ap2ID": "id-148049"
             }
           ],
           "fileTypeVersion": 1
@@ -43557,6 +46118,16 @@
           "ap2Name": "geometry",
           "ap1ID": "id-135463",
           "ap2ID": "id-30916"
+        },
+        {
+          "ap2Name": "Outline",
+          "ap1ID": "id-147893",
+          "ap2ID": "id-147993"
+        },
+        {
+          "ap2Name": "Outline",
+          "ap1ID": "id-147893",
+          "ap2ID": "id-148047"
         },
         {
           "ap2Name": "geometry",
