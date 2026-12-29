@@ -1736,7 +1736,7 @@
       "ioValues": [
         {
           "name": "Wood Thickness",
-          "ioValue": 12
+          "ioValue": 10.5
         }
       ],
       "topLevel": false,
@@ -5447,7 +5447,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": -1260
+              "ioValue": -1257.6
             },
             {
               "name": "yDist",
@@ -5496,7 +5496,7 @@
             },
             {
               "name": "Wood Thickness",
-              "ioValue": 12
+              "ioValue": 10.5
             }
           ],
           "topLevel": false,
@@ -5540,7 +5540,7 @@
               "ioValues": [
                 {
                   "name": "Wood Thickness",
-                  "ioValue": 12
+                  "ioValue": 10.5
                 },
                 {
                   "name": "Geometry",
@@ -5561,7 +5561,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -1249.6
+                      "ioValue": -1246.6
                     },
                     {
                       "name": "yDist",
@@ -5662,7 +5662,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 12
+                      "ioValue": 10.5
                     }
                   ]
                 },
@@ -6271,7 +6271,7 @@
                   "ioValues": [
                     {
                       "name": "T",
-                      "ioValue": 12
+                      "ioValue": 10.5
                     }
                   ],
                   "currentEquation": "1209.0+(2*T)+16.6"
@@ -6309,7 +6309,7 @@
                   "ioValues": [
                     {
                       "name": "X",
-                      "ioValue": 1249.6
+                      "ioValue": 1246.6
                     }
                   ],
                   "currentEquation": "-1*X"
@@ -6323,7 +6323,7 @@
                   "ioValues": [
                     {
                       "name": "x",
-                      "ioValue": 12
+                      "ioValue": 10.5
                     }
                   ],
                   "currentEquation": "-1*x"
@@ -6348,7 +6348,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": -12
+                      "ioValue": -10.5
                     }
                   ]
                 },
@@ -6385,7 +6385,7 @@
                   "ioValues": [
                     {
                       "name": "Wood Thickness",
-                      "ioValue": 12
+                      "ioValue": 10.5
                     }
                   ],
                   "topLevel": false,
@@ -6617,7 +6617,7 @@
                       "ioValues": [
                         {
                           "name": "Thickness",
-                          "ioValue": 12
+                          "ioValue": 10.5
                         },
                         {
                           "name": "Height",
@@ -6655,7 +6655,7 @@
                             },
                             {
                               "name": "thickness",
-                              "ioValue": 12
+                              "ioValue": 10.5
                             }
                           ],
                           "interpreterVersion": 0,
@@ -6824,7 +6824,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 1249.6
+                      "ioValue": 1246.6
                     },
                     {
                       "name": "yDist",
@@ -6959,7 +6959,7 @@
                       "ioValue": "__GEOMETRY_INPUT__"
                     },
                     {
-                      "name": "Ply Thickness",
+                      "name": "Ply_Thickness",
                       "ioValue": 12
                     }
                   ],
@@ -6991,7 +6991,7 @@
                       "x": 0.0187,
                       "y": 0.1818,
                       "uniqueID": "id-148129",
-                      "name": "Ply Thickness",
+                      "name": "Ply_Thickness",
                       "type": "number",
                       "options": []
                     },
@@ -7660,7 +7660,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 0,
+                          "ioValue": -1383.6,
                           "currentEquation": "-1371.6-Ply_Thickness"
                         },
                         {
@@ -7685,7 +7685,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 0,
+                          "ioValue": 1359.6,
                           "currentEquation": "1371.6-Ply_Thickness"
                         },
                         {
@@ -8145,7 +8145,7 @@
               "ioValues": [
                 {
                   "name": "Wood Thickness",
-                  "ioValue": 12
+                  "ioValue": 10.5
                 }
               ],
               "topLevel": false,
@@ -8159,7 +8159,7 @@
                   "ioValues": [
                     {
                       "name": "Wood Thickness",
-                      "ioValue": 12
+                      "ioValue": 10.5
                     },
                     {
                       "name": "Input Geometry",
@@ -8177,7 +8177,7 @@
                       "ioValues": [
                         {
                           "name": "T",
-                          "ioValue": 12
+                          "ioValue": 10.5
                         }
                       ],
                       "currentEquation": "2*T"
@@ -8194,7 +8194,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": -1249.6
+                          "ioValue": -1246.6
                         },
                         {
                           "name": "yDist",
@@ -8218,7 +8218,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 1249.6
+                          "ioValue": 1246.6
                         },
                         {
                           "name": "yDist",
@@ -8399,7 +8399,7 @@
                       "ioValues": [
                         {
                           "name": "T",
-                          "ioValue": 12
+                          "ioValue": 10.5
                         }
                       ],
                       "currentEquation": "-1*T"
@@ -8461,7 +8461,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 24
+                          "ioValue": 21
                         }
                       ]
                     },
@@ -8538,7 +8538,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": -12
+                          "ioValue": -10.5
                         }
                       ]
                     },
@@ -8550,7 +8550,7 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 24
+                          "ioValue": 21
                         },
                         {
                           "name": "y length",
@@ -8576,7 +8576,7 @@
                       "ioValues": [
                         {
                           "name": "T",
-                          "ioValue": 12
+                          "ioValue": 10.5
                         }
                       ],
                       "currentEquation": "1209.0+(2*T)+16.6"
@@ -8590,7 +8590,7 @@
                       "ioValues": [
                         {
                           "name": "X",
-                          "ioValue": 1249.6
+                          "ioValue": 1246.6
                         }
                       ],
                       "currentEquation": "-1*X"
@@ -8607,7 +8607,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 0,
+                          "ioValue": 1361.1,
                           "currentEquation": "(9*12*25.4)/2-Wood_Thickness"
                         },
                         {
@@ -8632,7 +8632,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 0,
+                          "ioValue": -1361.1,
                           "currentEquation": "Wood_Thickness-(9*12*25.4)/2"
                         },
                         {
@@ -8644,6 +8644,34 @@
                           "ioValue": 0
                         }
                       ]
+                    },
+                    {
+                      "atomType": "Equation",
+                      "x": 0.12,
+                      "y": 0.05,
+                      "uniqueID": "id-148466",
+                      "name": "(9*12*25.4)/2-T",
+                      "ioValues": [
+                        {
+                          "name": "T",
+                          "ioValue": 10.5
+                        }
+                      ],
+                      "currentEquation": "(9*12*25.4)/2-T"
+                    },
+                    {
+                      "atomType": "Equation",
+                      "x": 0.22,
+                      "y": 0.05,
+                      "uniqueID": "id-148471",
+                      "name": "-1*X",
+                      "ioValues": [
+                        {
+                          "name": "X",
+                          "ioValue": 1361.1
+                        }
+                      ],
+                      "currentEquation": "-1*X"
                     }
                   ],
                   "allConnectors": [
@@ -8726,6 +8754,11 @@
                       "ap2Name": "T",
                       "ap1ID": "8beb3462-40fc-45c4-b3d4-30286fecbb47",
                       "ap2ID": "f07340c4-bf53-484a-af3e-0aa73df5df32"
+                    },
+                    {
+                      "ap2Name": "T",
+                      "ap1ID": "8beb3462-40fc-45c4-b3d4-30286fecbb47",
+                      "ap2ID": "id-148466"
                     },
                     {
                       "ap2Name": "geometry",
@@ -8826,6 +8859,21 @@
                       "ap2Name": "Shape11",
                       "ap1ID": "id-148458",
                       "ap2ID": "aa8452b0-f5e7-4413-85ad-20f89cbf15d9"
+                    },
+                    {
+                      "ap2Name": "xDist",
+                      "ap1ID": "id-148466",
+                      "ap2ID": "id-148452"
+                    },
+                    {
+                      "ap2Name": "X",
+                      "ap1ID": "id-148466",
+                      "ap2ID": "id-148471"
+                    },
+                    {
+                      "ap2Name": "xDist",
+                      "ap1ID": "id-148471",
+                      "ap2ID": "id-148458"
                     }
                   ],
                   "fileTypeVersion": 1
@@ -8923,7 +8971,7 @@
                   "ioValues": [
                     {
                       "name": "h",
-                      "ioValue": 12
+                      "ioValue": 10.5
                     }
                   ],
                   "currentEquation": "-1*h"
@@ -8988,7 +9036,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": -12
+                      "ioValue": -10.5
                     }
                   ]
                 },
@@ -9049,7 +9097,7 @@
                   "ioValues": [
                     {
                       "name": "Wood Thickness",
-                      "ioValue": 12
+                      "ioValue": 10.5
                     }
                   ],
                   "topLevel": false,
@@ -9123,7 +9171,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": -12
+                          "ioValue": -10.5
                         }
                       ]
                     },
@@ -9139,7 +9187,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 12
+                          "ioValue": 10.5
                         }
                       ]
                     },
@@ -9152,7 +9200,7 @@
                       "ioValues": [
                         {
                           "name": "T",
-                          "ioValue": 12
+                          "ioValue": 10.5
                         }
                       ],
                       "currentEquation": "-1*T"
@@ -9829,7 +9877,7 @@
                   "ioValues": [
                     {
                       "name": "Wood Thickness",
-                      "ioValue": 12
+                      "ioValue": 10.5
                     }
                   ],
                   "topLevel": false,
@@ -9883,7 +9931,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 12
+                          "ioValue": 10.5
                         }
                       ]
                     },
@@ -9939,7 +9987,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 12
+                          "ioValue": 10.5
                         }
                       ]
                     },
@@ -10094,8 +10142,8 @@
                   "name": "Slot Clearance",
                   "ioValues": [
                     {
-                      "name": "Wood Thickness",
-                      "ioValue": 12
+                      "name": "Wood_Thickness",
+                      "ioValue": 10.5
                     }
                   ],
                   "topLevel": false,
@@ -10117,7 +10165,7 @@
                       "x": 0.0187,
                       "y": 0.1136,
                       "uniqueID": "id-148426",
-                      "name": "Wood Thickness",
+                      "name": "Wood_Thickness",
                       "type": "number",
                       "options": []
                     },
@@ -10149,7 +10197,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 10,
+                          "ioValue": 21,
                           "currentEquation": "2*Wood_Thickness"
                         }
                       ]
@@ -10174,8 +10222,8 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "-Wood_Thickness"
+                          "ioValue": -10.5,
+                          "currentEquation": "-1*Wood_Thickness"
                         }
                       ]
                     },
@@ -10369,7 +10417,7 @@
                   "ap2ID": "id-148372"
                 },
                 {
-                  "ap2Name": "Wood Thickness",
+                  "ap2Name": "Wood_Thickness",
                   "ap1ID": "f6e81609-66a3-4787-9222-bdc9ab38dab6",
                   "ap2ID": "id-148422"
                 },
@@ -10424,6 +10472,23 @@
                   "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
+            },
+            {
+              "atomType": "ExtractTag",
+              "x": 0.8,
+              "y": 0.5,
+              "uniqueID": "id-148476",
+              "name": "Extract Not Keep Out",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "tagIndex": 0,
+              "selectedTags": [],
+              "includeUntagged": false,
+              "notKeepOut": true
             }
           ],
           "allConnectors": [
@@ -10453,9 +10518,9 @@
               "ap2ID": "id-129521"
             },
             {
-              "ap2Name": "number or geometry",
+              "ap2Name": "geometry",
               "ap1ID": 1739774227831,
-              "ap2ID": 1739773892054
+              "ap2ID": "id-148476"
             },
             {
               "ap2Name": "Shape 3",
@@ -10466,6 +10531,11 @@
               "ap2Name": "Shape 2",
               "ap1ID": "6e38f30b-4797-4631-8de4-bedd96a376a1",
               "ap2ID": "id-129521"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-148476",
+              "ap2ID": 1739773892054
             }
           ],
           "fileTypeVersion": 1
@@ -10843,14 +10913,14 @@
               "ap2ID": "2a004008-64f7-4149-88ac-9dc879066e13"
             },
             {
+              "ap2Name": "number or geometry",
+              "ap1ID": "2a004008-64f7-4149-88ac-9dc879066e13",
+              "ap2ID": "19c6fbe2-d62e-42cd-a82b-37e6b8f359c0"
+            },
+            {
               "ap2Name": "geometry",
               "ap1ID": "5ffe0b36-1618-4d88-b27f-7f9dc572ac5f",
               "ap2ID": "621a3d2a-0731-41d0-9115-1107b11dd99d"
-            },
-            {
-              "ap2Name": "number or geometry",
-              "ap1ID": "621a3d2a-0731-41d0-9115-1107b11dd99d",
-              "ap2ID": "19c6fbe2-d62e-42cd-a82b-37e6b8f359c0"
             }
           ],
           "fileTypeVersion": 1
@@ -10863,8 +10933,12 @@
           "name": "Shiplap Walls",
           "ioValues": [
             {
+              "name": "Envlope",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
               "name": "Wood Thickness",
-              "ioValue": 12
+              "ioValue": 10.5
             }
           ],
           "topLevel": false,
@@ -10875,7 +10949,7 @@
               "y": 0.1136,
               "uniqueID": "01ed7e95-e78a-41fa-8150-170354547fc1",
               "name": "Envlope",
-              "type": "number",
+              "type": "geometry",
               "options": []
             },
             {
@@ -10964,14 +11038,14 @@
               "x": 0.5,
               "y": 0.9,
               "uniqueID": "a2efda75-4572-4df9-96c6-b92cdfb6c2d7",
-              "name": "1209.0+(T)+(17.46/2)",
+              "name": "1209.0+(T)+(16.6/2)",
               "ioValues": [
                 {
                   "name": "T",
-                  "ioValue": 12
+                  "ioValue": 10.5
                 }
               ],
-              "currentEquation": "1209.0+(T)+(17.46/2)"
+              "currentEquation": "1209.0+(T)+(16.6/2)"
             },
             {
               "atomType": "Move",
@@ -10985,7 +11059,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -1229.73
+                  "ioValue": -1227.8
                 },
                 {
                   "name": "yDist",
@@ -11009,7 +11083,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 1229.73
+                  "ioValue": 1227.8
                 },
                 {
                   "name": "yDist",
@@ -11367,7 +11441,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 17.46
+                      "ioValue": 16.6
                     },
                     {
                       "name": "y length",
@@ -11491,7 +11565,7 @@
               "ioValues": [
                 {
                   "name": "D",
-                  "ioValue": 1229.73
+                  "ioValue": 1227.8
                 }
               ],
               "currentEquation": "-1*D"
@@ -11600,7 +11674,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 1239
+              "ioValue": 1236.6
             },
             {
               "name": "yDist",
@@ -44064,7 +44138,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 1202
+                  "ioValue": 1200.4
                 },
                 {
                   "name": "yDist",
@@ -45990,11 +46064,6 @@
           "ap2ID": "7f54861d-e0f1-4946-b14c-080851e157de"
         },
         {
-          "ap2Name": "Envlope",
-          "ap1ID": 1738956981399,
-          "ap2ID": "912e598d-23d3-429e-9e08-ab5f4ac3b768"
-        },
-        {
           "ap2Name": "retain",
           "ap1ID": 1738957188514,
           "ap2ID": 1738958842644
@@ -46075,6 +46144,11 @@
           "ap2ID": 1738957188514
         },
         {
+          "ap2Name": "Envlope",
+          "ap1ID": "7f54861d-e0f1-4946-b14c-080851e157de",
+          "ap2ID": "912e598d-23d3-429e-9e08-ab5f4ac3b768"
+        },
+        {
           "ap2Name": "retain",
           "ap1ID": "912e598d-23d3-429e-9e08-ab5f4ac3b768",
           "ap2ID": "da9e0d72-7116-4568-8734-1721e6a0e1e1"
@@ -46128,6 +46202,11 @@
           "ap2Name": "Outline",
           "ap1ID": "id-147893",
           "ap2ID": "id-148047"
+        },
+        {
+          "ap2Name": "New Envlope",
+          "ap1ID": "id-147993",
+          "ap2ID": "7f54861d-e0f1-4946-b14c-080851e157de"
         },
         {
           "ap2Name": "geometry",
